@@ -1,0 +1,25 @@
+# Sample table. The champion ids and names below are placeholders, not a real
+# season; the pool sizes and odds are typical values and must be checked
+# against the current season. Replace this file with real data before relying
+# on the numbers it produces.
+
+# champ <id> <cost> <pool> <name>
+champ 101 1 22 SampleOneA
+champ 102 1 22 SampleOneB
+champ 201 2 20 SampleTwoA
+champ 301 3 17 SampleThreeA
+champ 401 4 10 SampleFourA
+champ 501 5 9 SampleFiveA
+
+# odds <level> <t1%> <t2%> <t3%> <t4%> <t5%>
+odds 1 100 0 0 0 0
+odds 2 100 0 0 0 0
+odds 3 75 25 0 0 0
+odds 4 55 30 15 0 0
+odds 5 45 33 20 2 0
+odds 6 30 40 25 5 0
+odds 7 19 30 40 10 1
+odds 8 18 25 32 22 3
+odds 9 10 20 25 35 10
+odds 10 5 10 20 40 25
+odds 11 1 2 12 50 35
