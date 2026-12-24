@@ -1,0 +1,59 @@
+{
+  "bindingFingerprint": "213993d484c6bb6cfa5178f2eaa9730108348f2035b83f3dc2889cb3fc42abca",
+  "clientDataVersion": "19.19.3",
+  "counts": {
+    "augments": 364,
+    "items": 172,
+    "traits": 49
+  },
+  "files": {
+    "augments.json": "2e19510e929f516a2509b4c72c0e293220fde2811f3d0b9100b2fd1502cddb3c",
+    "items.json": "d731e83ffaec2094c8cbddc4713be1eb55cae7df241a6631007fe06c3cdd6675",
+    "traits.json": "8797122519ad3b7c20f46ae06fbbb1546296908aa44d4333617dad95ba379eef"
+  },
+  "mode": "19",
+  "rulesVersion": "s20-19.19.3-verified-20261224",
+  "schema": 1,
+  "season": "S20",
+  "setId": "19",
+  "source": {
+    "chessJsCacheSha256": "3b8b3ad66d21aefbcdde59d78d9625c205f214758f1548d1c40ae8a7e324270b",
+    "collectedBy": "tools/build_static_tables.py",
+    "tables": {
+      "equip.js": {
+        "path": "D:\\WeGameApps\\rail_apps\\金铲铲之战 PC版（BETA测试）(2002867)\\jkchess_hd_Data\\Cache\\jcc-store-http_file_images_lol_act_jkzlk_js__19_19-bm3gpd.json",
+        "rows": 172,
+        "season": "S20",
+        "setId": "19",
+        "sha256": "05c936508040dc4cdf9d890e6ab86c2d8f428b80ff0bf2fec0e83ac6063901e7",
+        "time": "2026-12-17 10:25:51",
+        "version": "19.19.3"
+      },
+      "hex.js": {
+        "path": "D:\\WeGameApps\\rail_apps\\金铲铲之战 PC版（BETA测试）(2002867)\\jkchess_hd_Data\\Cache\\jcc-store-http_file_images_lol_act_jkzlk_js__19_19-y05tbm.json",
+        "rows": 364,
+        "season": "S20",
+        "setId": "19",
+        "sha256": "cfb9f3fce8604e87c9bd600b2dd4512688efecf65afbaaf92e8e5670822e633f",
+        "time": "2026-12-17 10:25:51",
+        "version": "19.19.3"
+      },
+      "trait.js": {
+        "path": "D:\\WeGameApps\\rail_apps\\金铲铲之战 PC版（BETA测试）(2002867)\\jkchess_hd_Data\\Cache\\jcc-store-http_file_images_lol_act_jkzlk_js__19_19-8w3z1t.json",
+        "rows": 108,
+        "season": "S20",
+        "setId": "19",
+        "sha256": "d25a59337718f943859b4374d76cd27f99290c1bfc925864d87a1fd604c58eef",
+        "time": "2026-12-17 10:25:51",
+        "version": "19.19.3"
+      }
+    }
+  },
+  "verified": {
+    "emblemTraitIdInTraitCheckIds": true,
+    "itemRecipeClosureInEquipTable": true,
+    "runtimeLinkageVerified": false,
+    "staticCacheVersionBound": true,
+    "traitSpeciesClassMappingCrossChecked": true
+  }
+}

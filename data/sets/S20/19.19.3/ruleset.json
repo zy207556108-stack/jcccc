@@ -1,0 +1,62 @@
+{
+  "costTierCount": 5,
+  "costTiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "eliminationReturnRule": "unverified_interval_envelope",
+  "interestBands": [],
+  "interestBandsCandidate": [
+    10,
+    20,
+    30,
+    50
+  ],
+  "interestCap": null,
+  "interestVerified": false,
+  "maxLevelWithVerifiedOdds": 10,
+  "maxStar": 4,
+  "modeKey": "19",
+  "poolCountPrimaryPlane": "CTAC_HeroKuNode.m_iCount",
+  "refreshCost": null,
+  "refreshCostLiveFieldNote": "CPlayer.refreshCost (CostData*) -> CostValue; read live, never hardcode 2",
+  "refreshCostVerified": false,
+  "renormalizeEmptyCostBands": true,
+  "renormalizeEmptyCostBandsVerified": false,
+  "rulesVersion": "s20-19.19.3-verified-20261224",
+  "season": "S20",
+  "setId": "19",
+  "shopReturnBeforeRefresh": true,
+  "shopReturnBeforeRefreshVerified": false,
+  "shopSlots": 5,
+  "shopSlotsVerified": true,
+  "starPoolConsumptionSource": "standard 3-merge: star1/2/3 poolCopiesOut = 1/3/9 (mergeArity 3); 4-star pool consumption NOT verified -> null/verified=false so runtime fails closed",
+  "starRules": {
+    "1": {
+      "mergeArity": 3,
+      "poolCopiesOut": 1,
+      "verified": true
+    },
+    "2": {
+      "mergeArity": 3,
+      "poolCopiesOut": 3,
+      "verified": true
+    },
+    "3": {
+      "mergeArity": 3,
+      "poolCopiesOut": 9,
+      "verified": true
+    },
+    "4": {
+      "mergeArity": 3,
+      "poolCopiesOut": null,
+      "verified": false
+    }
+  },
+  "version": "19.19.3",
+  "xpToNext": {},
+  "xpVerified": false
+}

@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "step": "exit_keep_driver",
+      "rc": 0,
+      "stdout": "OK host exiting and keeping kernel driver resident\n"
+    }
+  ],
+  "before": {
+    "pids": [
+      20764
+    ],
+    "driverInitialized": "1",
+    "Connected": "1",
+    "MemReady": "1",
+    "Deducted": "0",
+    "ExpiresAtUnix": "1798134271",
+    "BalancePoints": "6",
+    "RemainingSeconds": "73497"
+  },
+  "workCleanup": {
+    "removedStaleFiles": 4,
+    "remainingWorkEntries": 2
+  },
+  "build": {
+    "rc": 0,
+    "tail": "-- jcc: building resident host jcc_drv_host with DEV_TAO_VM SDK\n-- Configuring done (0.3s)\n-- Generating done (0.0s)\n-- Build files have been written to: D:/jcc/build\n[1/6] Linking CXX executable jcc_selftest.exe\n[2/6] Linking CXX executable jcc_read_backend_test.exe\n[3/6] Linking CXX executable jcc_il2cpp_test.exe\n[4/6] Linking CXX executable jcc_app_test.exe\n[5/6] Building CXX object CMakeFiles\\jcc_drv_host.dir\\tools\\drv_host.cpp.obj\n[6/6] Linking CXX executable jcc_drv_host.exe\n"
+  },
+  "exeChecks": {
+    "requireAdmin": true,
+    "perMonitorV2": true,
+    "keyAsciiFound": false,
+    "keyUtf16Found": false
+  },
+  "start": {
+    "rc": 0,
+    "stdout": "driver host READY, PID=19760, logs=D:\\jcc\\build\\drv_host\\stdout-20261224-051940.log\n",
+    "stderr": ""
+  },
+  "after": {
+    "pids": [
+      19760
+    ],
+    "driverInitialized": "1",
+    "Connected": "1",
+    "MemReady": "1",
+    "Deducted": "0",
+    "ExpiresAtUnix": "1798134271",
+    "BalancePoints": "6",
+    "RemainingSeconds": "73489"
+  },
+  "timestampLocal": "2026-12-24 05:19:41"
+}

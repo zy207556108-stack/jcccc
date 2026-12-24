@@ -1,0 +1,3284 @@
+{
+  "augments": [
+    {
+      "desc": "在输掉你的战斗环节之后，获得2金币和一次免费的商店刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/calculatedloss2.png",
+      "id": 1002,
+      "isLegend": false,
+      "level": 2,
+      "name": "存心失利"
+    },
+    {
+      "desc": "你不再获得利息，但会在每个玩家对战回合开始时获得3金币。立刻获得3金币。  利息是你每储存10金币时获得的额外金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hyperroll2.png",
+      "id": 1003,
+      "isLegend": false,
+      "level": 2,
+      "name": "花到上头"
+    },
+    {
+      "desc": "获得1件随机成装。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/itemgrabbag1.png",
+      "id": 1006,
+      "isLegend": false,
+      "level": 1,
+      "name": "装备百宝袋 I"
+    },
+    {
+      "desc": "回合开始时：你备战席上的装备会随机变化。  获得1件随机基础装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora1.png",
+      "id": 1007,
+      "isLegend": false,
+      "level": 1,
+      "name": "潘朵拉的装备 I"
+    },
+    {
+      "desc": "立刻获得1件随机成装，并在8个玩家对战回合之后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/salvage2.png",
+      "id": 1008,
+      "isLegend": false,
+      "level": 2,
+      "name": "打捞桶"
+    },
+    {
+      "desc": "如果在一个玩家对战回合结束时你的备战席没有任何英雄，则获得3经验。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/clearmind2.png",
+      "id": 1011,
+      "isLegend": false,
+      "level": 2,
+      "name": "清晰头脑"
+    },
+    {
+      "desc": "在战斗开始12秒后，你的队伍获得20%伤害增幅。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ascension1.png",
+      "id": 1021,
+      "isLegend": false,
+      "level": 1,
+      "name": "部分飞升"
+    },
+    {
+      "desc": "你的队伍获得12%全能汲取。溢出的治疗量会转化为护盾，最高可达到200护盾值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/celestialblessing1.png",
+      "id": 1022,
+      "isLegend": false,
+      "level": 1,
+      "name": "星界赐福 I"
+    },
+    {
+      "desc": "没有携带任何装备的弈子们获得30护甲和魔法抗性。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/makeshift1.png",
+      "id": 1023,
+      "isLegend": false,
+      "level": 1,
+      "name": "应急护甲 I"
+    },
+    {
+      "desc": "获得1个秘法手套",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves1.png",
+      "id": 1068,
+      "isLegend": false,
+      "level": 1,
+      "name": "秘法帮派"
+    },
+    {
+      "desc": "在8个玩家对战后，获得1个【神器锻造器】。  这个锻造器提供4个选项。神器是可以提供独特效果的强力装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/longtimecrafting1.png",
+      "id": 1093,
+      "isLegend": false,
+      "level": 1,
+      "name": "休眠锻炉"
+    },
+    {
+      "desc": "获得10次免费刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rollingfordays1.png",
+      "id": 1134,
+      "isLegend": false,
+      "level": 1,
+      "name": "嘀个痛快！ I"
+    },
+    {
+      "desc": "在你到达9级时，提供27金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lategamespecialist1.png",
+      "id": 1147,
+      "isLegend": false,
+      "level": 1,
+      "name": "后期专家"
+    },
+    {
+      "desc": "在每个回合开始时，处在备战席最右侧3个栏位的弈子变为随机的同费用弈子。获得1金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora_sbench1.png",
+      "id": 1148,
+      "isLegend": false,
+      "level": 1,
+      "name": "潘朵拉的备战席"
+    },
+    {
+      "desc": "获得1个随机【纹章】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/branchingout1.png",
+      "id": 1158,
+      "isLegend": false,
+      "level": 1,
+      "name": "节外生枝"
+    },
+    {
+      "desc": "即刻获得1个随机的2费弈子。在你每次升级时，再次获得一个相同弈子。（弈子：？？？）",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/caretakerschosenlegend1.png",
+      "id": 1478,
+      "isLegend": false,
+      "level": 1,
+      "name": "游神的盟友"
+    },
+    {
+      "desc": "获得2个1费弈子、1个2费弈子和1个3费弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/onetwothree1.png",
+      "id": 1479,
+      "isLegend": false,
+      "level": 1,
+      "name": "一，二，三"
+    },
+    {
+      "desc": "获得每个1费弈子各1个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/missedconnections1.png",
+      "id": 1625,
+      "isLegend": false,
+      "level": 1,
+      "name": "别再错过"
+    },
+    {
+      "desc": "在一名敌人倒下时，相距最近的那个己方弈子获得250治疗效果。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/healingorbs1.png",
+      "id": 1634,
+      "isLegend": false,
+      "level": 1,
+      "name": "治疗法球 I"
+    },
+    {
+      "desc": "获得1个【次级英雄复制器】。在5个玩家对战回合后获得另一个。  这个物品允许你能复制一个3费或以下的弈子。  剩余回合数：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/buildinganarmy1.png",
+      "id": 1646,
+      "isLegend": false,
+      "level": 1,
+      "name": "团队建设"
+    },
+    {
+      "desc": "获得1个随机的基础装备、2金币、和1个随机的5费弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/onetwofive1.png",
+      "id": 1650,
+      "isLegend": false,
+      "level": 1,
+      "name": "一，二，五！"
+    },
+    {
+      "desc": "获得1个【基础装备锻造器】和3金币。  这个锻造器提供4个选项。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ironassets1.png",
+      "id": 1701,
+      "isLegend": false,
+      "level": 1,
+      "name": "黑铁资产"
+    },
+    {
+      "desc": "你在选秀回合中总能自由移动。获得5金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/youngandwildandfree1.png",
+      "id": 1712,
+      "isLegend": false,
+      "level": 1,
+      "name": "不拘一格"
+    },
+    {
+      "desc": "你的最大利息提升至10。获得22金币。  利息是你每储存10金币时获得的额外金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/richgetricher3.png",
+      "id": 1713,
+      "isLegend": false,
+      "level": 3,
+      "name": "对冲基金"
+    },
+    {
+      "desc": "获得10经验值。 ",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverspoon1.png",
+      "id": 1714,
+      "isLegend": false,
+      "level": 1,
+      "name": "银汤匙"
+    },
+    {
+      "desc": "获得20点经验。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/knowledgedownload1.png",
+      "id": 1715,
+      "isLegend": false,
+      "level": 1,
+      "name": "知识下载 I"
+    },
+    {
+      "desc": "每当你将要获得一个基础装备时，转而获得1个【基础装备锻造器】。获得1个随机的基础装备。  这个锻造器提供4个选项。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thecustomerisalwaysright1.png",
+      "id": 1718,
+      "isLegend": false,
+      "level": 1,
+      "name": "基础装备自助餐"
+    },
+    {
+      "desc": "未携带装备的弈子们在倒下时有45%几率掉落1金币。  金币掉落数量：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goodforsomething1.png",
+      "id": 1789,
+      "isLegend": false,
+      "level": 1,
+      "name": "有用之材 I"
+    },
+    {
+      "desc": "回合开始时：你备战席上的装备会随机变化。  获得2件随机基础装备与1金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora2.png",
+      "id": 2007,
+      "isLegend": false,
+      "level": 2,
+      "name": "潘朵拉的装备 II"
+    },
+    {
+      "desc": "立刻获得1件随机成装，并在4个玩家对战回合之后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/salvage2.png",
+      "id": 2008,
+      "isLegend": false,
+      "level": 2,
+      "name": "打捞桶+"
+    },
+    {
+      "desc": "你的弈子们只要携带了1件装备，就会获得100生命值和15%物理加成。获得1把【暴风大剑】",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cybernetic2.png",
+      "id": 2018,
+      "isLegend": false,
+      "level": 2,
+      "name": "源计划植入"
+    },
+    {
+      "desc": "在战斗开始12秒后，你的队伍获得35%伤害增幅。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/finalascension2.png",
+      "id": 2021,
+      "isLegend": false,
+      "level": 2,
+      "name": "飞升"
+    },
+    {
+      "desc": "你的队伍获得18%全能汲取。溢出的治疗量会转化为护盾，最高可达到400护盾值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/celestialblessing2.png",
+      "id": 2022,
+      "isLegend": false,
+      "level": 2,
+      "name": "星界赐福 II"
+    },
+    {
+      "desc": "没有携带任何装备的弈子们获得55护甲和魔法抗性。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/makeshift2.png",
+      "id": 2023,
+      "isLegend": false,
+      "level": 2,
+      "name": "应急护甲 II"
+    },
+    {
+      "desc": "每回合获得1次免费的商店刷新。获得2金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade2.png",
+      "id": 2069,
+      "isLegend": false,
+      "level": 2,
+      "name": "嘀嘀街区"
+    },
+    {
+      "desc": "你的弈子们只要携带了1件装备，就会获得100生命值和2.0法力回复。获得1个【女神之泪】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cyberneticuplink2.png",
+      "id": 2110,
+      "isLegend": false,
+      "level": 2,
+      "name": "源计划上行链路"
+    },
+    {
+      "desc": "你棋盘上的弈子永久变形为一个比自身高1费的随机弈子（最高5费）。获得2个【装备拆卸器】和3次刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/recombobulator1.png",
+      "id": 2127,
+      "isLegend": false,
+      "level": 1,
+      "name": "变形重组器"
+    },
+    {
+      "desc": "己方获得15%暴击几率和【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jeweledlotus2.png",
+      "id": 2128,
+      "isLegend": false,
+      "level": 2,
+      "name": "珠光莲花 I"
+    },
+    {
+      "desc": "如果你恰好登场了相同英雄的2个弈子，那么他们都会获得30%物理加成和法术加成、30护甲和魔法抗性。当你将弈子升至3星时，获得该英雄的1个2星弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/doubletrouble2.png",
+      "id": 2133,
+      "isLegend": false,
+      "level": 2,
+      "name": "好事成双 II"
+    },
+    {
+      "desc": "获得3件随机基础装备、2金币和1个【装备重铸器】。  【装备重铸器】允许你将任一装备随机成另一件装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/grabbag2.png",
+      "id": 2184,
+      "isLegend": false,
+      "level": 2,
+      "name": "大百宝袋"
+    },
+    {
+      "desc": "获得1个【金铲铲】、3件随机基础装备和5金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/urfsgrabbag33.png",
+      "id": 2185,
+      "isLegend": false,
+      "level": 3,
+      "name": "阿福的百宝袋"
+    },
+    {
+      "desc": "即刻获得4个随机的1费弈子。如果玩家对战回合结束时你的备战席已满，提供3经验。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/dizzy2.png",
+      "id": 2189,
+      "isLegend": false,
+      "level": 2,
+      "name": "纷乱头脑"
+    },
+    {
+      "desc": "【秘法手套】总会为你的弈子们提供推荐装备。获得2个【拳套】与4金币",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/luckygloves3.png",
+      "id": 2276,
+      "isLegend": false,
+      "level": 3,
+      "name": "幸运手套"
+    },
+    {
+      "desc": "在你每次升级时提供1个2星弈子和1金币。这个弈子的费用位阶是你的等级减4(最大值：5费)。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/treasuretrove3.png",
+      "id": 2294,
+      "isLegend": false,
+      "level": 3,
+      "name": "生日礼物"
+    },
+    {
+      "desc": "在你达到5级、6级、7级和8级时获得1个【基础装备锻造器】。  这个锻造器提供4个选项。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/caretakerschosenlegend2.png",
+      "id": 2478,
+      "isLegend": false,
+      "level": 2,
+      "name": "游神的眷顾"
+    },
+    {
+      "desc": "在一名敌人倒下时，相距最近的那个己方弈子获得575治疗效果。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/healingorbs2.png",
+      "id": 2634,
+      "isLegend": false,
+      "level": 2,
+      "name": "治疗法球 II"
+    },
+    {
+      "desc": "你的弈子们获得44生命值、4%物理加成、4%法术加成、4护甲、4魔抗、4%攻击速度和4法力值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tonsofstats2.png",
+      "id": 2705,
+      "isLegend": false,
+      "level": 2,
+      "name": "成吨的属性！"
+    },
+    {
+      "desc": "获得30点经验。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/knowledgedownload2.png",
+      "id": 2715,
+      "isLegend": false,
+      "level": 2,
+      "name": "知识下载 II"
+    },
+    {
+      "desc": "获得2个【次级英雄复制器】和6金币。  这个物品允许你能复制一个3费或以下的弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heroicgrabbag2.png",
+      "id": 2804,
+      "isLegend": false,
+      "level": 2,
+      "name": "英勇福袋"
+    },
+    {
+      "desc": "现在以及每个阶段开始时，获得4经验值和3次免费刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/epoch2.png",
+      "id": 2896,
+      "isLegend": false,
+      "level": 2,
+      "name": "新纪元"
+    },
+    {
+      "desc": "获得3金币。每个玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，则获得2经验值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slammin2.png",
+      "id": 2917,
+      "isLegend": false,
+      "level": 2,
+      "name": "物尽其用"
+    },
+    {
+      "desc": "回合开始时：你备战席上的装备会随机变化。  获得1件随机光明武器。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora3.png",
+      "id": 3007,
+      "isLegend": false,
+      "level": 3,
+      "name": "潘朵拉的装备 III"
+    },
+    {
+      "desc": "即刻获得8经验值。在你购买经验值的时候，免费获得额外的2经验值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/levelup3.png",
+      "id": 3008,
+      "isLegend": false,
+      "level": 3,
+      "name": "升级咯！"
+    },
+    {
+      "desc": "你的队伍获得25%全能汲取。溢出的治疗量会转化为护盾，最高可达到1000护盾值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/celestialblessing3.png",
+      "id": 3022,
+      "isLegend": false,
+      "level": 3,
+      "name": "星界赐福 III"
+    },
+    {
+      "desc": "每当你的商店刷新时，你都有45%几率获得1次免费刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldenticket3.png",
+      "id": 3065,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩门票"
+    },
+    {
+      "desc": "获得2个【秘法手套】，在5个玩家对战回合后，获得额外1个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves3.png",
+      "id": 3068,
+      "isLegend": false,
+      "level": 3,
+      "name": "秘法帮派 II"
+    },
+    {
+      "desc": "每回合获得1次免费的商店刷新。获得8金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade2.png",
+      "id": 3069,
+      "isLegend": false,
+      "level": 2,
+      "name": "嘀嘀街区加强版"
+    },
+    {
+      "desc": "从4件神器中选出1件。  神器是可以提供独特效果的强力装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/portableforge2.png",
+      "id": 3093,
+      "isLegend": false,
+      "level": 2,
+      "name": "便携锻炉"
+    },
+    {
+      "desc": "己方获得25%暴击几率、10%暴击伤害和【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jeweledlotus3.png",
+      "id": 3128,
+      "isLegend": false,
+      "level": 3,
+      "name": "珠光莲花 II"
+    },
+    {
+      "desc": "从5件光明武器中选出1件。获得1个【装备拆卸器】。  光明武器是各个成装的超级加强版。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/radiantrelics3.png",
+      "id": 3132,
+      "isLegend": false,
+      "level": 3,
+      "name": "光明圣物"
+    },
+    {
+      "desc": "获得1个大金蛋，需要11个回合来孵化，在孵化时提供大量战利品。赢下玩家对战回合后会使孵化倒计时加快1个额外的回合。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thegoldenegg3.png",
+      "id": 3137,
+      "isLegend": false,
+      "level": 3,
+      "name": "金蛋"
+    },
+    {
+      "desc": "在与玩家的战斗后，如果你赢了则获得2经验，如果你输了则获得3经验。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/learningfromexperience2.png",
+      "id": 3158,
+      "isLegend": false,
+      "level": 2,
+      "name": "耐心学习"
+    },
+    {
+      "desc": "提供+2最大队伍规模，但你在输掉一场玩家对战回合后会承受2倍的玩家伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cursedcrown3.png",
+      "id": 3269,
+      "isLegend": false,
+      "level": 3,
+      "name": "诅咒冠冕"
+    },
+    {
+      "desc": "立刻以及之后的每10个玩家对战回合后获得1个【神器锻造器】。  神器是可以提供独特效果的强力装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/livingforge3.png",
+      "id": 3270,
+      "isLegend": false,
+      "level": 3,
+      "name": "活体锻炉"
+    },
+    {
+      "desc": "【秘法手套】总会为你的弈子们提供推荐装备。即刻获得2个【拳套】，然后在4场玩家对战后获得另一个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/luckygloves3.png",
+      "id": 3276,
+      "isLegend": false,
+      "level": 3,
+      "name": "幸运手套+"
+    },
+    {
+      "desc": "立刻以及接下来的6个回合开始时，获得1件随机基础装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/buriedtreasureslegend3.png",
+      "id": 3486,
+      "isLegend": false,
+      "level": 3,
+      "name": "珍藏财宝III"
+    },
+    {
+      "desc": "获得1个【光明秘法手套】。每回合装备2件随机的临时光明武器。  光明武器是各个成装的超级加强版。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rollthedice3.png",
+      "id": 3627,
+      "isLegend": false,
+      "level": 3,
+      "name": "交给运气"
+    },
+    {
+      "desc": "你的弈子们获得88生命值、8%物理加成、8%法术加成、8护甲、8魔抗、8%攻击速度和8法力值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tonsofstats3.png",
+      "id": 3705,
+      "isLegend": false,
+      "level": 3,
+      "name": "成吨的属性！"
+    },
+    {
+      "desc": "获得2个【次级英雄复制器】和8金币。  这个物品允许你能复制一个3费或以下的弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heroicgrabbag2.png",
+      "id": 3804,
+      "isLegend": false,
+      "level": 2,
+      "name": "英勇福袋+"
+    },
+    {
+      "desc": "获得一个强大的随机奖励。(52金币，58经验值，1件成装锻造器和金蛋，36次免费刷新，3件幸运装备推荐器和1件装备拆卸器，金铲铲和金锅锅和2件基础装备锻造器，光明版幸运装备宝箱和8金币和1件装备拆卸器，3个秘法手套和1个拆卸器，6件不同的基础装备，带1件光明装备、神器装备、成装的魔像)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/calltochaos3.png",
+      "id": 3851,
+      "isLegend": false,
+      "level": 3,
+      "name": "混沌召唤"
+    },
+    {
+      "desc": "获得1个随机3星1费弈子和9金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/constructacompanion3.png",
+      "id": 3852,
+      "isLegend": false,
+      "level": 3,
+      "name": "来个好伙计！"
+    },
+    {
+      "desc": "现在以及每个阶段开始时，获得8经验值和3次免费刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/epoch2.png",
+      "id": 3896,
+      "isLegend": false,
+      "level": 2,
+      "name": "新纪元+"
+    },
+    {
+      "desc": "立刻获得4金币和10经验值。每个玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，则获得2经验值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slammin2.png",
+      "id": 3917,
+      "isLegend": false,
+      "level": 2,
+      "name": "物尽其用+"
+    },
+    {
+      "desc": "回合开始时：你备战席上的装备会随机变化。  获得2件随机基础装备与4金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora2.png",
+      "id": 4007,
+      "isLegend": false,
+      "level": 2,
+      "name": "潘朵拉的装备 II+"
+    },
+    {
+      "desc": "在你升级时，获得相当于你等级数+1的免费商店刷新次数。获得7金币。 ",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade3.png",
+      "id": 4069,
+      "isLegend": false,
+      "level": 3,
+      "name": "大买特买"
+    },
+    {
+      "desc": "获得1个随机【纹章】和1个【装备重铸器】。  【装备重铸器】允许你将任一装备随机成另一件装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/branchingout1.png",
+      "id": 4158,
+      "isLegend": false,
+      "level": 1,
+      "name": "节外生枝+"
+    },
+    {
+      "desc": "获得2个【次级英雄复制器】和14金币。  这个物品允许你能复制一个3费或以下的弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heroicgrabbag2.png",
+      "id": 4804,
+      "isLegend": false,
+      "level": 2,
+      "name": "英勇福袋++"
+    },
+    {
+      "desc": "回合开始时：你备战席上的装备会随机变化。  获得2件随机基础装备与6金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandora2.png",
+      "id": 5007,
+      "isLegend": false,
+      "level": 2,
+      "name": "潘朵拉的装备 II++"
+    },
+    {
+      "desc": "将你的连胜数设为4。获得4金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/calledshot1.png",
+      "id": 10004,
+      "isLegend": false,
+      "level": 1,
+      "name": "进攻宣告"
+    },
+    {
+      "desc": "立刻获得5次刷新。每回合，如果你在上一回合未购买任何弈子，则会获得1次免费刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/patienceisavirtue1.png",
+      "id": 10011,
+      "isLegend": false,
+      "level": 1,
+      "name": "耐心是一种美德"
+    },
+    {
+      "desc": "在战斗开始时处在最前排中心的那个己方弈子获得15%伤害增幅和25%最大生命值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/findyourcenter1.png",
+      "id": 10048,
+      "isLegend": false,
+      "level": 1,
+      "name": "核心位的觉悟"
+    },
+    {
+      "desc": "在赢得玩家对战回合后，获得1金币。如果该玩家的生命值高于你，则获得6金币作为替代。即刻获得1金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kingslayer1.png",
+      "id": 10196,
+      "isLegend": false,
+      "level": 1,
+      "name": "弑君突刺"
+    },
+    {
+      "desc": "每当你合成一件成装时，获得2次刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/craftedcrafting1.png",
+      "id": 10214,
+      "isLegend": false,
+      "level": 1,
+      "name": "精心打造"
+    },
+    {
+      "desc": "失去你场上和备战席上的所有弈子。获得1个【训练假人】，其生命值为失去所有弈子的75%总生命值。这个假人每阶段获得1150生命值。获得1个非坦克的2星2费弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/dummify1.png",
+      "id": 10236,
+      "isLegend": false,
+      "level": 1,
+      "name": "假人化"
+    },
+    {
+      "desc": "前两排的敌方弈子们每2秒损失3护甲和魔抗。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/corrosion1.png",
+      "id": 10252,
+      "isLegend": false,
+      "level": 1,
+      "name": "腐蚀"
+    },
+    {
+      "desc": "在后排开始战斗的己方弈子，在战斗开始时的生命值为80%，但会获得16%的伤害增幅。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/glasscannon1.png",
+      "id": 10253,
+      "isLegend": false,
+      "level": 1,
+      "name": "玻璃大炮 I"
+    },
+    {
+      "desc": "获得1个随机白银阶强化符文和2金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny1.png",
+      "id": 10494,
+      "isLegend": false,
+      "level": 1,
+      "name": "白银命运"
+    },
+    {
+      "desc": "每个阶段两次，获得一个随机弈子。它的费用会在每个阶段提升。这个效果会在收到1个5费弈子后结束。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/sliceoflife1.png",
+      "id": 10495,
+      "isLegend": false,
+      "level": 1,
+      "name": "人生切片"
+    },
+    {
+      "desc": "投掷一个骰子。根据总点数获得奖励。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slightlymagicroll1.png",
+      "id": 10559,
+      "isLegend": false,
+      "level": 1,
+      "name": "轻量魔法投掷"
+    },
+    {
+      "desc": "你购买的下个1费弈子变为3星。获得5金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/constructacompanion1.png",
+      "id": 10571,
+      "isLegend": false,
+      "level": 1,
+      "name": "锻造挚友"
+    },
+    {
+      "desc": "战斗开始时，前排每有1个己方弈子，你的队伍获得30生命值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boxinglessons1.png",
+      "id": 10573,
+      "isLegend": false,
+      "level": 1,
+      "name": "拳击课程"
+    },
+    {
+      "desc": "你的队伍获得10%物理加成。每5秒，额外获得4%。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/marcsman1.png",
+      "id": 10574,
+      "isLegend": false,
+      "level": 1,
+      "name": "集中火力"
+    },
+    {
+      "desc": "获得1个【巨人腰带】。在你的队伍承受75000伤害后，额外获得2个。  已承受的伤害：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/extrabuckles1.png",
+      "id": 10579,
+      "isLegend": false,
+      "level": 1,
+      "name": "战时补给：巨人腰带"
+    },
+    {
+      "desc": "获得1个【女神之泪】。在你的队伍消耗7000法力值后，额外获得2个。  已消耗的法力值：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/griefofthegreatgoddess1.png",
+      "id": 10581,
+      "isLegend": false,
+      "level": 1,
+      "name": "战时补给：女神之泪"
+    },
+    {
+      "desc": "获得1个【暴风大剑】。在你的队伍造成65000物理伤害后，额外获得2个。  已造成的伤害：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/carveapath1.png",
+      "id": 10582,
+      "isLegend": false,
+      "level": 1,
+      "name": "战时补给：暴风大剑"
+    },
+    {
+      "desc": "获得1个【反曲之弓】。在你的队伍攻击1000次后，额外获得2个。  攻击次数：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/recurvewrecker1.png",
+      "id": 10583,
+      "isLegend": false,
+      "level": 1,
+      "name": "战时补给：反曲之弓"
+    },
+    {
+      "desc": "获得1个随机2星2费弈子和1金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kickstart1.png",
+      "id": 10586,
+      "isLegend": false,
+      "level": 1,
+      "name": "博弈开启"
+    },
+    {
+      "desc": "获得1个拥有额外生命值(随阶段提升)的巨大训练假人。每4秒，电击距离最近的3个敌人，造成5%最大生命值的真实伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thetower1.png",
+      "id": 10587,
+      "isLegend": false,
+      "level": 1,
+      "name": "高塔"
+    },
+    {
+      "desc": "获得12金币，随后掷一枚硬币，如果是正面，再获得4金币。  结果：正面朝上！结果：反面朝上！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/feelinglucky1.png",
+      "id": 10614,
+      "isLegend": false,
+      "level": 1,
+      "name": "手气不错"
+    },
+    {
+      "desc": "战斗开始时：弈子为其他邻格弈子提供7护甲和魔法抗性。此效果可叠加。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/grouphugi1.png",
+      "id": 10615,
+      "isLegend": false,
+      "level": 1,
+      "name": "拥抱 I"
+    },
+    {
+      "desc": "战斗开始时：弈子为其他邻格弈子提供10护甲和魔法抗性。此效果可叠加。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/grouphugii2.png",
+      "id": 10616,
+      "isLegend": false,
+      "level": 2,
+      "name": "拥抱 II"
+    },
+    {
+      "desc": "获得1个由【无用大棒】合成的随机成装。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rodsmith1.png",
+      "id": 10629,
+      "isLegend": false,
+      "level": 1,
+      "name": "杖之工匠"
+    },
+    {
+      "desc": "获得1个由【暴风大剑】合成的随机成装。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swordsmith1.png",
+      "id": 10630,
+      "isLegend": false,
+      "level": 1,
+      "name": "剑之工匠"
+    },
+    {
+      "desc": "提供2件随机基础装备",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/smallgrabbag1.png",
+      "id": 10631,
+      "isLegend": false,
+      "level": 1,
+      "name": "小小福袋"
+    },
+    {
+      "desc": "如果你的第一排有且只有2个弈子，为他们提供100额外生命值、35护甲和35魔抗。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/twinguardians1.png",
+      "id": 10632,
+      "isLegend": false,
+      "level": 1,
+      "name": "双子守护神"
+    },
+    {
+      "desc": "每个回合开始时，损失备战席最右侧栏位的弈子。当你通过这种方式损失的弈子总价值达到33金币时，获得强力奖励。立刻获得1个3费弈子。(当前：0)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/expedition1.png",
+      "id": 10707,
+      "isLegend": false,
+      "level": 1,
+      "name": "远征"
+    },
+    {
+      "desc": "友军每受到4次攻击，会对附近的敌人造成25~80(基于当前阶段)魔法伤害(1秒冷却)。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/electrocharging1.png",
+      "id": 10708,
+      "isLegend": false,
+      "level": 1,
+      "name": "电火花 I"
+    },
+    {
+      "desc": "获得价值12金币的随机弈子。(保证至少一个3费弈子！)  (每个弈子都有小几率拥有全息效果！)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterpack2.png",
+      "id": 10731,
+      "isLegend": false,
+      "level": 2,
+      "name": "扩展包"
+    },
+    {
+      "desc": "每有1名拥有相同特质/职业的友军，这些弈子们就会获得1.0%物理加成、1.0%法术加成、1.0护甲和1.0魔法抗性。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/verticality1.png",
+      "id": 10750,
+      "isLegend": false,
+      "level": 1,
+      "name": "纵深 I"
+    },
+    {
+      "desc": "获得3个2费弈子。在6个回合后，再获得3个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/champdelivery1.png",
+      "id": 10751,
+      "isLegend": false,
+      "level": 1,
+      "name": "弈子配送"
+    },
+    {
+      "desc": "获得3个3费弈子。在6个回合后，再获得3个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/champdelivery1.png",
+      "id": 10752,
+      "isLegend": false,
+      "level": 1,
+      "name": "弈子配送+"
+    },
+    {
+      "desc": "获得3个4费弈子。在6个回合后，再获得3个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/champdelivery1.png",
+      "id": 10753,
+      "isLegend": false,
+      "level": 1,
+      "name": "弈子配送++"
+    },
+    {
+      "desc": "你失去20玩家生命值，但在5个玩家对战回合后，获得3个4费弈子和5金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/futurefocused1.png",
+      "id": 10754,
+      "isLegend": false,
+      "level": 1,
+      "name": "高瞻远瞩"
+    },
+    {
+      "desc": "储存相当于你获得利息的金币。在3-3回合，获得相当于你100%已储存金币的金币。立刻获得1金币。  即将到来的金币：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/capitalgains1.png",
+      "id": 10755,
+      "isLegend": false,
+      "level": 1,
+      "name": "资本利得 I"
+    },
+    {
+      "desc": "你现在赢得或输掉对战后，增加的连胜或连败数翻倍。获得2金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rapidstreaker1.png",
+      "id": 10756,
+      "isLegend": false,
+      "level": 1,
+      "name": "连败连胜才能连鸡"
+    },
+    {
+      "desc": "立刻以及每过5个回合，获得2个提升属性的消耗品。  剩余回合数:0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/statsonstats1.png",
+      "id": 10795,
+      "isLegend": false,
+      "level": 1,
+      "name": "属性叠属性"
+    },
+    {
+      "desc": "获得1个随机黄金阶强化符文，但会失去5金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer1.png",
+      "id": 10797,
+      "isLegend": false,
+      "level": 1,
+      "name": "盲盒"
+    },
+    {
+      "desc": "获得1个随机黄金阶强化符文，但会失去8金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer1.png",
+      "id": 10798,
+      "isLegend": false,
+      "level": 1,
+      "name": "盲盒"
+    },
+    {
+      "desc": "获得1个随机黄金阶强化符文，但会失去14金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer1.png",
+      "id": 10799,
+      "isLegend": false,
+      "level": 1,
+      "name": "盲盒"
+    },
+    {
+      "desc": "获得8金币。你的队伍获得1%暴击几率。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/critquintessence1.png",
+      "id": 10810,
+      "isLegend": false,
+      "level": 1,
+      "name": "暴击符文"
+    },
+    {
+      "desc": "获得1件由【巨人腰带】合成的随机成装。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beltsmith1.png",
+      "id": 10813,
+      "isLegend": false,
+      "level": 1,
+      "name": "带之工匠 I"
+    },
+    {
+      "desc": "获得1个【伊莉丝】。你最强大的那个【伊莉丝】成为一个魔法刺客，且可以噬咬敌人1次。她在获得击杀后，可以再次噬咬低生命值的敌人。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bitemarks1.png",
+      "id": 10815,
+      "isLegend": false,
+      "level": 1,
+      "name": "齿痕"
+    },
+    {
+      "desc": "获得1个【莉莉娅】。你最强大的那个【莉莉娅】成为一个魔法战士，围绕着棋盘蹦蹦跳跳，并造成可叠加的持续魔法伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/dancinnprancin1.png",
+      "id": 10816,
+      "isLegend": false,
+      "level": 1,
+      "name": "我又蹦又唱"
+    },
+    {
+      "desc": "获得1个【奥拉夫】。你最强大的那个【奥拉夫】成为一个远程物理射手。他的技能现在是单体目标技能，每次施放都会使该技能变得更强。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/axecrescendo1.png",
+      "id": 10817,
+      "isLegend": false,
+      "level": 1,
+      "name": "狂斧渐强音"
+    },
+    {
+      "desc": "获得1个【瑟提】。你最强大的那个【瑟提】成为一个物理战士。他现在可以出拳处决敌人，并将其揍飞。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/punchline1.png",
+      "id": 10818,
+      "isLegend": false,
+      "level": 1,
+      "name": "爆梗重拳"
+    },
+    {
+      "desc": "你的战士和刺客移动得更快，并获得10%攻击速度。当生命值低于50%时，这些加成翻倍。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fighterflight1.png",
+      "id": 10823,
+      "isLegend": false,
+      "level": 1,
+      "name": "战斗机编队"
+    },
+    {
+      "desc": "在赢得玩家对战后，获得1次免费商店刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/keepingtempo1.png",
+      "id": 10825,
+      "isLegend": false,
+      "level": 1,
+      "name": "跟上节奏"
+    },
+    {
+      "desc": "每过7场玩家对战，获得1个【成装锻造器】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/worldtour1.png",
+      "id": 10826,
+      "isLegend": false,
+      "level": 1,
+      "name": "世界巡演"
+    },
+    {
+      "desc": "获得1个【凯南】。你最强大的那个【凯南】成为一个魔法刺客。他在获得击杀后，会永久增加其技能的真实伤害。  额外真实伤害：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heselectric1.png",
+      "id": 10830,
+      "isLegend": false,
+      "level": 1,
+      "name": "他是电 他是光"
+    },
+    {
+      "desc": "战斗开始时，你独立成对的友军获得3%伤害减免和5%伤害增幅。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duet1.png",
+      "id": 10835,
+      "isLegend": false,
+      "level": 1,
+      "name": "奇异二重奏"
+    },
+    {
+      "desc": "获得一个【女神之泪】。进行3场对玩家战斗后，获得一个【无用大棒】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/casterapprentice1.png",
+      "id": 10836,
+      "isLegend": false,
+      "level": 1,
+      "name": "法师学徒"
+    },
+    {
+      "desc": "获得一个【拳套】。进行3场对玩家战斗后，获得一个【锁子甲】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fighterapprentice1.png",
+      "id": 10837,
+      "isLegend": false,
+      "level": 1,
+      "name": "战士学徒"
+    },
+    {
+      "desc": "获得一个【反曲之弓】。进行3场对玩家战斗后，获得一个【暴风大剑】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/marksmanapprentice1.png",
+      "id": 10838,
+      "isLegend": false,
+      "level": 1,
+      "name": "射手学徒"
+    },
+    {
+      "desc": "获得一个【巨人腰带】。进行3场对玩家战斗后，获得一个【负极斗篷】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tankapprentice1.png",
+      "id": 10839,
+      "isLegend": false,
+      "level": 1,
+      "name": "坦克学徒"
+    },
+    {
+      "desc": "立刻获得3金币、3玩家生命值和3次刷新，并在4个回合后获得1个随机3费弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/34time1.png",
+      "id": 10846,
+      "isLegend": false,
+      "level": 1,
+      "name": "四分之三拍"
+    },
+    {
+      "desc": "立刻获得4金币、4玩家生命值和4次刷新，并在4个回合后获得1个随机4费弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/44time1.png",
+      "id": 10847,
+      "isLegend": false,
+      "level": 1,
+      "name": "四分之四拍"
+    },
+    {
+      "desc": "获得6个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。  蘑菇有小概率变成巨型蘑菇，提供双倍战利品",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bundleoshrooms1.png",
+      "id": 10857,
+      "isLegend": false,
+      "level": 1,
+      "name": "蘑菇大礼包"
+    },
+    {
+      "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。  作弊码：[4#18028#10859#227]",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cheatcode1.png",
+      "id": 10859,
+      "isLegend": false,
+      "level": 1,
+      "name": "作弊码"
+    },
+    {
+      "desc": "获得总价值10金币且拥有同一羁绊的弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/reunionshowiii1.png",
+      "id": 10860,
+      "isLegend": false,
+      "level": 1,
+      "name": "重聚演出"
+    },
+    {
+      "desc": "战斗开始12秒后，你的队伍治疗12%最大生命值，并且敌人受到相当于8%最大生命值的真实伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thedrop1.png",
+      "id": 10862,
+      "isLegend": false,
+      "level": 1,
+      "name": "爆点 I"
+    },
+    {
+      "desc": "开启一个武器库并选择一个生成金币的神器，并获得1个【装备拆卸器】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/allthatshimmers2.png",
+      "id": 20002,
+      "isLegend": false,
+      "level": 2,
+      "name": "闪若金鳞"
+    },
+    {
+      "desc": "获得26金币。在每个回合开始时，在50金币之上，每拥有10金币就会获得1次永久的刷新(最多80金币)。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/invested3.png",
+      "id": 20009,
+      "isLegend": false,
+      "level": 3,
+      "name": "投资+"
+    },
+    {
+      "desc": "每回合，获得你在上一场战斗中首先击败的那个弈子的一个1星版本。当你通过这种方式获得的弈子总价值达到21金币时，获得1个【秘法手套】。  (已转化：0/21金币) 若该弈子你未解锁，则将其转化为金币",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pilfer2.png",
+      "id": 20013,
+      "isLegend": false,
+      "level": 2,
+      "name": "挖角"
+    },
+    {
+      "desc": "在3件基础装备中选择1件。在接下来的2回合，获得1件该基础装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/replication2.png",
+      "id": 20015,
+      "isLegend": false,
+      "level": 2,
+      "name": "反响"
+    },
+    {
+      "desc": "获得1个随机的1费弈子。每回合开始时都会获得该弈子的又一个1星版本，持续至本局游戏结束。（弈子：？？？）",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/worththewait2.png",
+      "id": 20021,
+      "isLegend": false,
+      "level": 2,
+      "name": "值得等待"
+    },
+    {
+      "desc": "获得2个随机的5费弈子和2件相同的随机基础装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/douqueue2.png",
+      "id": 20041,
+      "isLegend": false,
+      "level": 2,
+      "name": "双排"
+    },
+    {
+      "desc": "获得1个【幸运装备宝箱】和1个【装备拆卸器】和7金币。  对1个弈子使用【幸运装备宝箱】，即可从1个推荐装备武器库中进行选择！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/exclusivecustomization2.png",
+      "id": 20141,
+      "isLegend": false,
+      "level": 2,
+      "name": "专属定制"
+    },
+    {
+      "desc": "投掷3个骰子，根据总点数获得奖励。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/amagicalroll2.png",
+      "id": 20205,
+      "isLegend": false,
+      "level": 2,
+      "name": "魔法投掷"
+    },
+    {
+      "desc": "获得一个2星2费弈子。造成80玩家伤害后，获得一个装有高费弈子和装备的宝箱。 (当前：0)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/warpath2.png",
+      "id": 20208,
+      "isLegend": false,
+      "level": 2,
+      "name": "征战之路"
+    },
+    {
+      "desc": "参与玩家对战回合后，弈子无法再回到备战席或出售。在玩家对战回合后，你的队伍获得1%生命值、1.0%物理加成和法术加成。  当前：0%【生命上限】，0.0%【物理加成】【法术加成】",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/noscoutnopivot2.png",
+      "id": 20216,
+      "isLegend": false,
+      "level": 2,
+      "name": "不侦察，不变阵"
+    },
+    {
+      "desc": "获得3金币。你每获得1利息，己方弈子们的最大生命值就永久提高8。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/investmentstrategy2.png",
+      "id": 20217,
+      "isLegend": false,
+      "level": 2,
+      "name": "投资策略 I"
+    },
+    {
+      "desc": "你的下一个强化符文的位阶提高一阶。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/powerup1.png",
+      "id": 20224,
+      "isLegend": false,
+      "level": 1,
+      "name": "强化之能量"
+    },
+    {
+      "desc": "在每回合开始时，所有持有【金锅锅】或【金铲铲】装备的己方弈子都会给最近的弈子提供70永久生命值。获得1个【金锅锅】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cookingpot2.png",
+      "id": 20225,
+      "isLegend": false,
+      "level": 2,
+      "name": "金色炊具"
+    },
+    {
+      "desc": "在最后一排开始战斗的弈子，在战斗开始时的生命值为80%，但会获得25%的伤害增幅。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/glasscannon2.png",
+      "id": 20253,
+      "isLegend": false,
+      "level": 2,
+      "name": "玻璃大炮 II"
+    },
+    {
+      "desc": "获得1个【女神之泪】。你的队伍获得1法力回复。对战开始12秒后，该数值提升至3。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/crymeariver2.png",
+      "id": 20471,
+      "isLegend": false,
+      "level": 2,
+      "name": "泪流成河"
+    },
+    {
+      "desc": "获得1个随机黄金阶强化符文和3金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny2.png",
+      "id": 20477,
+      "isLegend": false,
+      "level": 2,
+      "name": "黄金命运"
+    },
+    {
+      "desc": "获得1个随机黄金阶强化符文和5金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny2.png",
+      "id": 20478,
+      "isLegend": false,
+      "level": 2,
+      "name": "黄金命运+"
+    },
+    {
+      "desc": "你无法选择你的选秀奖励。每次选秀回合获得额外的6玩家生命值和8金币。 当你没有选择一个选秀奖励时，你会被给予一个未被选择的弈子和其携带的装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hardbargain2.png",
+      "id": 20480,
+      "isLegend": false,
+      "level": 2,
+      "name": "砍价高手"
+    },
+    {
+      "desc": "你的队伍获得10护甲和魔法抗性。在生命值降至50%以下时，这个加成提升至40，持续到战斗结束。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/plotarmor2.png",
+      "id": 20489,
+      "isLegend": false,
+      "level": 2,
+      "name": "应急护盾"
+    },
+    {
+      "desc": "获得1个随机白银阶强化符文和4金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny1.png",
+      "id": 20494,
+      "isLegend": false,
+      "level": 1,
+      "name": "白银命运+"
+    },
+    {
+      "desc": "在接下来的5个战斗回合，你的小队规模为1，但你登场的那个弈子拥有巨幅提升过的各属性。该弈子的每次击败都会使你获得1经验。在此之后，获得2件基础装备。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/sololeveling2.png",
+      "id": 20496,
+      "isLegend": false,
+      "level": 2,
+      "name": "独自升级"
+    },
+    {
+      "desc": "在接下来的3个回合中禁用你的商店。然后获得32经验值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/timeskip2.png",
+      "id": 20498,
+      "isLegend": false,
+      "level": 2,
+      "name": "时间跳跃"
+    },
+    {
+      "desc": "获得1个【班克斯的魔法帽】。【班克斯的魔法帽】提供1法力回复，并且它的携带者每参与击败一次，它就会永久获得1%法术加成。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deadliercaps3.png",
+      "id": 20502,
+      "isLegend": false,
+      "level": 3,
+      "name": "更要命的帽子"
+    },
+    {
+      "desc": "获得1个【锐利之刃】。【锐利之刃】的携带者每参与1次击败，【锐利之刃】永久获得1%物理加成。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deadlierblades3.png",
+      "id": 20503,
+      "isLegend": false,
+      "level": 3,
+      "name": "更要命的战刃"
+    },
+    {
+      "desc": "获得1个【振奋盔甲】。每5秒，【振奋盔甲】会治疗1格内的己方弈子8%已损失生命值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/spiritofredemption2.png",
+      "id": 20575,
+      "isLegend": false,
+      "level": 2,
+      "name": "救赎盔甲"
+    },
+    {
+      "desc": "获得1个【圣盾使的誓约】。【圣盾使的誓约】为其携带者提供自所有来源的15%额外法力值与提供175点最大生命值上限。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/promisedprotection2.png",
+      "id": 20577,
+      "isLegend": false,
+      "level": 2,
+      "name": "承诺之护"
+    },
+    {
+      "desc": "获得1个【坚定之心】。【坚定之心】的携带者每存活10秒，【坚定之心】就会额外获得18永久最大生命值。 已获得：0永久最大生命值",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/healthygains2.png",
+      "id": 20578,
+      "isLegend": false,
+      "level": 2,
+      "name": "心之钢"
+    },
+    {
+      "desc": "获得33金币。你的下一个强化符文阶位降低一级。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/advancedloanplus2.png",
+      "id": 20584,
+      "isLegend": false,
+      "level": 2,
+      "name": "高级贷款+"
+    },
+    {
+      "desc": "获得1个【大天使之杖】。如果【大天使之杖】的携带者拥有110%或以上的法术加成，【大天使之杖】还会为其额外提供2法力回复。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/seraphimsstaff2.png",
+      "id": 20586,
+      "isLegend": false,
+      "level": 2,
+      "name": "炽天使之拥"
+    },
+    {
+      "desc": "获得1个【石像鬼石板甲】。战斗开始时：携带了【石像鬼石板甲】并且独自站一排的那些己方弈子获得17%最大生命值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/soloplate2.png",
+      "id": 20593,
+      "isLegend": false,
+      "level": 2,
+      "name": "单身板甲"
+    },
+    {
+      "desc": "立刻获得5金币。在阶段3-7，获得1个【三相之力】。【三相之力】为同一排的己方弈子们提供一个15%生命值护盾。  2023【怪兽来袭】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/infinityprotection2.png",
+      "id": 20612,
+      "isLegend": false,
+      "level": 2,
+      "name": "三相庇护"
+    },
+    {
+      "desc": "获得11金币、1个2星1费弈子、1个2费弈子、2个3费弈子、1经验值和1次商店刷新次数。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cognitiveoverload2.png",
+      "id": 20613,
+      "isLegend": false,
+      "level": 2,
+      "name": "认知过载"
+    },
+    {
+      "desc": "获得18金币，随后掷一枚硬币，如果是正面，再获得6金币。  结果：正面朝上！结果：反面朝上！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/feelinglucky1.png",
+      "id": 20614,
+      "isLegend": false,
+      "level": 1,
+      "name": "手气不错+"
+    },
+    {
+      "desc": "己方弈子们获得15护甲和魔法抗性，每次玩家升级会提升该加成2。  2022【双城之战】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bodyguardstraining2.png",
+      "id": 20616,
+      "isLegend": false,
+      "level": 2,
+      "name": "利落保镖"
+    },
+    {
+      "desc": "在战斗环节开始8秒后，晕眩所有敌方弈子1.5秒。在战斗18秒后，重复该效果。  2024云顶之弈澳门公开赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/arcaneviktory2.png",
+      "id": 20619,
+      "isLegend": false,
+      "level": 2,
+      "name": "双城赢家"
+    },
+    {
+      "desc": "获得1个随机2星2费弈子。在6级时，获得1件【随机散件】。在9级时，获得1个随机2星5费弈子。  2024【画中灵】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/birthdayreunion2.png",
+      "id": 20624,
+      "isLegend": false,
+      "level": 2,
+      "name": "生日聚会"
+    },
+    {
+      "desc": "你的队伍获得3%物理加成和法术加成。每场玩家对战回合结束后，该加成提升1%。1费弈子们获得双倍该加成。 物理加成和法术加成：3% 2023云顶之弈拉斯维加斯公开赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/earlylearning2.png",
+      "id": 20625,
+      "isLegend": false,
+      "level": 2,
+      "name": "宝宝学院"
+    },
+    {
+      "desc": "在你到达8级时，获得20次商店刷新。  2023【符文大陆传说】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/epicrolldown2.png",
+      "id": 20626,
+      "isLegend": false,
+      "level": 2,
+      "name": "8级嘀干的传说"
+    },
+    {
+      "desc": "获得1个随机纹章。你的3费弈子和携带着【纹章】的已方弈子获得150生命值和12%攻击速度。  《光明与黑暗》赛季-2021",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/legionofthrees2.png",
+      "id": 20628,
+      "isLegend": false,
+      "level": 2,
+      "name": "三幻神"
+    },
+    {
+      "desc": "获得1个由【无用大棒】合成的随机成装，1回合后再获得1件。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rodsmith2.png",
+      "id": 20629,
+      "isLegend": false,
+      "level": 2,
+      "name": "杖之工匠"
+    },
+    {
+      "desc": "获得1个由【暴风大剑】合成的随机成装，1回合后再获得1件。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swordsmith2.png",
+      "id": 20630,
+      "isLegend": false,
+      "level": 2,
+      "name": "剑之工匠"
+    },
+    {
+      "desc": "获得1个随机纹章。3回合后再获得1个随机纹章",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/spreadingroots2.png",
+      "id": 20633,
+      "isLegend": false,
+      "level": 2,
+      "name": "蔓延之根"
+    },
+    {
+      "desc": "立刻并在剩余游戏时间内每回合获得7金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/money-monsoon3.png",
+      "id": 20642,
+      "isLegend": false,
+      "level": 3,
+      "name": "摇钱树"
+    },
+    {
+      "desc": "每损失1玩家生命值，你的队伍获得4生命值和0.4%攻击速度。  生命值加成：0 攻击速度加成：0.0%",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/comebackstory3.png",
+      "id": 20643,
+      "isLegend": false,
+      "level": 3,
+      "name": "绝境反击"
+    },
+    {
+      "desc": "在战斗环节开始时，友军们会获得30%攻击速度，持续4秒。在参与击败后，友军们向他们的下一个目标冲刺，并再次获得此加成。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/combatgrace2.png",
+      "id": 20649,
+      "isLegend": false,
+      "level": 2,
+      "name": "挑战者的优雅"
+    },
+    {
+      "desc": "获得1个【大亨之铠】。携带【大亨之铠】的弈子占用2个弈子栏位，但获得600生命值和15%伤害减免。  【大亨之铠】提供金币，以及战斗力。 2022【巨龙之境】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thegoldendragon2.png",
+      "id": 20651,
+      "isLegend": false,
+      "level": 2,
+      "name": "金霖龙"
+    },
+    {
+      "desc": "获得21金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/windfall2.png",
+      "id": 20654,
+      "isLegend": false,
+      "level": 2,
+      "name": "获得21金币"
+    },
+    {
+      "desc": "每个玩家战斗回合开始时，获得2经验值。你的5费弈子们获得12%生命值和12%攻击速度  2025【赛博之城】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lategamescaling2.png",
+      "id": 20661,
+      "isLegend": false,
+      "level": 2,
+      "name": "后期收益"
+    },
+    {
+      "desc": "获得1件随机基础装备。你的小队每消耗2200法力值，就会提供1个额外基础装备(装备获得进度0/3)。  已消耗的法力值：0/2200",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/wovenmagicthevidalion2.png",
+      "id": 20673,
+      "isLegend": false,
+      "level": 2,
+      "name": "纺织魔法"
+    },
+    {
+      "desc": "获得1个随机纹章和1个【成装锻造器】。与该纹章有同一特质/职业的己方弈子们获得30%攻击速度。  2025【双城之战2】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/westicktogeter3.png",
+      "id": 20674,
+      "isLegend": false,
+      "level": 3,
+      "name": "水乳交融"
+    },
+    {
+      "desc": "获得1个【鬼索的狂暴之刃】。当2名玩家淘汰后，获得40金币。  2021【命运之轮】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/speedydoublekill2.png",
+      "id": 20675,
+      "isLegend": false,
+      "level": 2,
+      "name": "一波带走俩"
+    },
+    {
+      "desc": "获得2个随机纹章和2金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/spreadingroots2.png",
+      "id": 20681,
+      "isLegend": false,
+      "level": 2,
+      "name": "蔓延之根+"
+    },
+    {
+      "desc": "立刻获得7金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/moneyhungry2.png",
+      "id": 20701,
+      "isLegend": false,
+      "level": 2,
+      "name": "贪财"
+    },
+    {
+      "desc": "友军每受到4次攻击，会对附近的敌人造成55~110(基于当前阶段)魔法伤害(1秒冷却)。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/electrocharging2.png",
+      "id": 20708,
+      "isLegend": false,
+      "level": 2,
+      "name": "电火花 II"
+    },
+    {
+      "desc": "获得2金币，并抛一枚硬币。如果硬币正面朝上，获得1个光明版幸运装备宝箱。如果硬币反面朝上，获得2个成装锻造器。  结果：正面朝上！结果：反面朝上！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldengamble3.png",
+      "id": 20721,
+      "isLegend": false,
+      "level": 3,
+      "name": "黄金赌约"
+    },
+    {
+      "desc": "获得3金币，并抛一枚硬币。如果硬币正面朝上，获得1个光明版幸运装备宝箱。如果硬币反面朝上，获得2个成装锻造器。  结果：正面朝上！结果：反面朝上！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldengamble3.png",
+      "id": 20722,
+      "isLegend": false,
+      "level": 3,
+      "name": "黄金赌约+"
+    },
+    {
+      "desc": "获得6金币，并抛一枚硬币。如果硬币正面朝上，获得1个光明版幸运装备宝箱。如果硬币反面朝上，获得2个成装锻造器。  结果：正面朝上！结果：反面朝上！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goldengamble3.png",
+      "id": 20723,
+      "isLegend": false,
+      "level": 3,
+      "name": "黄金赌约++"
+    },
+    {
+      "desc": "获得价值18金币的随机弈子。(保证至少一个4费弈子！)  (每个弈子都有小几率拥有全息效果！)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterpack2.png",
+      "id": 20731,
+      "isLegend": false,
+      "level": 2,
+      "name": "扩展包+"
+    },
+    {
+      "desc": "获得1个随机4费弈子。该弈子每携带1件装备，你的队伍获得120生命值。  弈子:[]。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fourcing2.png",
+      "id": 20742,
+      "isLegend": false,
+      "level": 2,
+      "name": "四之力"
+    },
+    {
+      "desc": "每有1名拥有相同特质/职业的友军，这些弈子们就会获得2.0%物理加成、2.0%法术加成、2.0护甲和2.0魔法抗性。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/verticality2.png",
+      "id": 20750,
+      "isLegend": false,
+      "level": 2,
+      "name": "纵深 II"
+    },
+    {
+      "desc": "储存相当于你获得利息的金币。在3-3回合，获得相当于你125%已储存金币的金币。立刻获得3金币。  即将到来的金币：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/capitalgains2.png",
+      "id": 20755,
+      "isLegend": false,
+      "level": 2,
+      "name": "资本利得 II"
+    },
+    {
+      "desc": "你首次将1个弈子升至3星时，在剩余游戏时间内的每回合都会获得1个其1星复制体。将与该弈子相同的弈子再次升至3星时，提供额外的1星复制体。获得1个【次级英雄复制器】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/weighttheworth22.png",
+      "id": 20758,
+      "isLegend": false,
+      "level": 2,
+      "name": "等待得值"
+    },
+    {
+      "desc": "获得10次免费商店刷新。当你到达9级时，获得3次免费商店刷新和1个【英雄复制器】。  2020【银河战争】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/maxbuild2.png",
+      "id": 20759,
+      "isLegend": false,
+      "level": 2,
+      "name": "顶尖构筑"
+    },
+    {
+      "desc": "棋盘的右下角出现1个【冠军格】。在其中的弈子获得15%伤害增幅和15%攻击速度，并且其每参与5次击杀就会掉落1金币。  2026【英雄联盟传奇】全球总决赛  金币数量：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/itsmebaby2.png",
+      "id": 20783,
+      "isLegend": false,
+      "level": 2,
+      "name": "是我，宝贝！"
+    },
+    {
+      "desc": "你的棋盘上每有1个不同的可解锁弈子，你的队伍就会获得40生命值和3%攻击速度。  当前加成:0生命值和0%攻击速度。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rarecollection2.png",
+      "id": 20787,
+      "isLegend": false,
+      "level": 2,
+      "name": "稀有珍藏"
+    },
+    {
+      "desc": "每阶段开始时(以及当前阶段)，获得2次免费刷新，你每拥有250来自【高能流行】的【热度】，还会再获得1次。获得1个2星【吉格斯】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rerollsexe2.png",
+      "id": 20788,
+      "isLegend": false,
+      "level": 2,
+      "name": "刷新.exe"
+    },
+    {
+      "desc": "【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockallnite2.png",
+      "id": 20789,
+      "isLegend": false,
+      "level": 2,
+      "name": "彻夜摇滚"
+    },
+    {
+      "desc": "获得1个3费非坦克弈子，以及一个与其最后列出特质/职业相匹配的纹章。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/backlineblueprint2.png",
+      "id": 20790,
+      "isLegend": false,
+      "level": 2,
+      "name": "后排蓝图"
+    },
+    {
+      "desc": "获得1个2星1费坦克弈子，以及一个与其最后列出特质/职业相匹配的纹章。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/frontlinefoundation2.png",
+      "id": 20791,
+      "isLegend": false,
+      "level": 2,
+      "name": "前线地基"
+    },
+    {
+      "desc": "【摇滚恶魔】弈子或【地狱偶像】每参与2次击杀，就会为【地狱偶像】永久提供15生命值、2%物理加成和法术加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。  当前属性： 生命值：0 物理加成和法术加成：0%",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/blindbox2.png",
+      "id": 20792,
+      "isLegend": false,
+      "level": 2,
+      "name": "寄灭绝于偶像"
+    },
+    {
+      "desc": "【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ourheartsaligned2.png",
+      "id": 20793,
+      "isLegend": false,
+      "level": 2,
+      "name": "声浪高涨，心跳合拍！"
+    },
+    {
+      "desc": "处于A面时，你每收集30【珠光贵气】，【真实伤害】弈子就会获得1%攻击速度和10生命值。处于B面时，输掉战斗后获得3金币。 获得1个【凯南】、1个【奇亚娜】和1个【赛娜】。  已收集【珠光贵气】：0，攻击速度：0%，生命值：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/painintopassion3.png",
+      "id": 20794,
+      "isLegend": false,
+      "level": 3,
+      "name": "化痛苦为激情"
+    },
+    {
+      "desc": "立刻以及每过5个回合，获得3个提升属性的消耗品。  剩余回合数:0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/statsonstats2.png",
+      "id": 20795,
+      "isLegend": false,
+      "level": 2,
+      "name": "属性叠属性 II"
+    },
+    {
+      "desc": "获得1个【训练假人】，其携带着1个总能刷新出坦克装备的【秘法手套】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/armorstand2.png",
+      "id": 20796,
+      "isLegend": false,
+      "level": 2,
+      "name": "盔甲架"
+    },
+    {
+      "desc": "获得1个随机棱彩阶强化符文，但会失去8金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer2.png",
+      "id": 20797,
+      "isLegend": false,
+      "level": 2,
+      "name": "盲盒 II"
+    },
+    {
+      "desc": "获得1个随机棱彩阶强化符文，但会失去12金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbringer2.png",
+      "id": 20798,
+      "isLegend": false,
+      "level": 2,
+      "name": "盲盒 II"
+    },
+    {
+      "desc": "当你赢得战斗时，每有1个存活的弈子，就会有5%几率掉落1金币。每登场1个【编舞师】，该几率还会再提升15%。获得2个【编舞师】。  当前几率：0%",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/danceparty2.png",
+      "id": 20799,
+      "isLegend": false,
+      "level": 2,
+      "name": "舞蹈派对"
+    },
+    {
+      "desc": "在【迅击鼓手】攻击250次和1000次后，都会获得1个【成装锻造器】和7金币。获得1个【吉格斯】和1个【芸阿娜】。  已攻击次数：0。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/deathbyathousandcuts2.png",
+      "id": 20800,
+      "isLegend": false,
+      "level": 2,
+      "name": "千刀万剐"
+    },
+    {
+      "desc": "你的【离子火花】弈子获得5%物理加成和法术加成，每收到粉丝们赠送的50份【礼物】，该加成就会永久提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。  已收到礼物:0 当前加成0% ",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/foreverburningbrighter2.png",
+      "id": 20801,
+      "isLegend": false,
+      "level": 2,
+      "name": "各绽异彩，光芒万丈"
+    },
+    {
+      "desc": "每3秒，生命值最高的3个敌人会受到相当于5%最大生命值的魔法伤害。你每登场1个【离子火花】弈子，该伤害还会再提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。  当前伤害：5% ",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lightupthesky2.png",
+      "id": 20802,
+      "isLegend": false,
+      "level": 2,
+      "name": "夜空正被点亮"
+    },
+    {
+      "desc": "每次通过【五杀乐队】羁绊处决1个敌人时，你的【五杀乐队】弈子都会永久获得6生命值。获得1个【奥拉夫】、1个【纳尔】和1个【卡尔萨斯】。  生命值：0",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/gatheringstorm2.png",
+      "id": 20803,
+      "isLegend": false,
+      "level": 2,
+      "name": "风暴聚集"
+    },
+    {
+      "desc": "如果你拥有2及以上的已激活乐队，你的队伍获得18%物理加成和法术加成。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/battleofthebands2.png",
+      "id": 20804,
+      "isLegend": false,
+      "level": 2,
+      "name": "乐队之战"
+    },
+    {
+      "desc": "你的【爵士乐】弈子从【爵士乐】羁绊中获得的生命值和伤害增幅提升220%。获得1个【卢锡安】和1个【加里奥】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/digonthis2.png",
+      "id": 20805,
+      "isLegend": false,
+      "level": 2,
+      "name": "洗耳恭听"
+    },
+    {
+      "desc": "当你将1个【K/DA】弈子升至2星时，免费获得1个【K/DA】弈子。获得1个【莉莉娅】和1个【妮蔻】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/starpower2.png",
+      "id": 20806,
+      "isLegend": false,
+      "level": 2,
+      "name": "巨星能量"
+    },
+    {
+      "desc": "战斗开始时，你最强大的2个且身上的装备件数未达到3的【K/DA】弈子获得1件临时的推荐装备和30生命值。获得1个【妮蔻】和1个【莉莉娅】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/runningwild2.png",
+      "id": 20807,
+      "isLegend": false,
+      "level": 2,
+      "name": "叫嚣着狂乱的极致"
+    },
+    {
+      "desc": "在每场玩家对战后，被【海之歌】乐器强化的每个不同的【海之歌】弈子都有几率发掘一些战利品！获得1个【塔里克】、1个【佐伊】和1个【雷克顿】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/unearthedtreasure3.png",
+      "id": 20808,
+      "isLegend": false,
+      "level": 3,
+      "name": "赶海"
+    },
+    {
+      "desc": "最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/immortalizedintheater2.png",
+      "id": 20809,
+      "isLegend": false,
+      "level": 2,
+      "name": "在剧院中永生"
+    },
+    {
+      "desc": "获得14金币。你的队伍获得1%暴击几率。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/critquintessence1.png",
+      "id": 20810,
+      "isLegend": false,
+      "level": 1,
+      "name": "暴击符文+"
+    },
+    {
+      "desc": "立刻获得1件由【巨人腰带】合成的随机成装，并在1个回合后再获得1件。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beltsmith2.png",
+      "id": 20813,
+      "isLegend": false,
+      "level": 2,
+      "name": "带之工匠 II"
+    },
+    {
+      "desc": "获得1个【安妮】并解锁【提伯斯】。你最强大的那个【安妮】成为一个魔法术师，在战斗开始时会跳到你最强大的那个【提伯斯】身上。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/annieaugment2.png",
+      "id": 20814,
+      "isLegend": false,
+      "level": 2,
+      "name": "举高点，提伯斯！我看不到舞台"
+    },
+    {
+      "desc": "获得1个【雷克顿】。你最强大的那个【雷克顿】成为一个物理战士。他在战斗开始时会惬意地晒着日光浴，但当1名友军陷入危险时会跳入战场。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/lifeguardonduty2.png",
+      "id": 20819,
+      "isLegend": false,
+      "level": 2,
+      "name": "救生员值班中"
+    },
+    {
+      "desc": "你的战士和刺客移动得更快，并获得18%攻击速度。当生命值低于50%时，这些加成翻倍。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/fighterflight2.png",
+      "id": 20823,
+      "isLegend": false,
+      "level": 2,
+      "name": "战斗机编队 II"
+    },
+    {
+      "desc": "你接下来2次购买1个独特可解锁5费弈子时，获得该弈子的1件推荐装备与7金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/aimhigh2.png",
+      "id": 20824,
+      "isLegend": false,
+      "level": 2,
+      "name": "志存高远"
+    },
+    {
+      "desc": "获得1个【反曲之弓】。你的队伍获得10%攻击速度。战斗开始12秒后，该加成提升至30%。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/espresso2.png",
+      "id": 20827,
+      "isLegend": false,
+      "level": 2,
+      "name": "浓缩咖啡"
+    },
+    {
+      "desc": "获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。在4个回合后，获得1个【蕾欧娜】，1个【艾克】和1个【玛尔扎哈】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/stakeholdermanagement2.png",
+      "id": 20831,
+      "isLegend": false,
+      "level": 2,
+      "name": "股东大会"
+    },
+    {
+      "desc": "获得1个【海克斯科技枪刃】。你的【海克斯科技枪刃】现在治疗友军时会以75%效能治疗第二个目标。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/armedandgenerous2.png",
+      "id": 20833,
+      "isLegend": false,
+      "level": 2,
+      "name": "悬枪济世"
+    },
+    {
+      "desc": "你和你的对手的前2排变为舞池，友军每在舞池中停留1秒，就会获得2.5%物理加成和法术加成。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/submittothepit2.png",
+      "id": 20834,
+      "isLegend": false,
+      "level": 2,
+      "name": "冲进舞池"
+    },
+    {
+      "desc": "战斗开始时，你独立成对的友军获得5%伤害减免和8%伤害增幅。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duet2.png",
+      "id": 20835,
+      "isLegend": false,
+      "level": 2,
+      "name": "奇异二重奏 II"
+    },
+    {
+      "desc": "获得28金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/windfall2.png",
+      "id": 20840,
+      "isLegend": false,
+      "level": 2,
+      "name": "获得28金币"
+    },
+    {
+      "desc": "【非主流】击杀敌人时有几率掉落战利品，且该几率会基于暴击几率提升。战利品的价值也可以触发暴击，从而提供更多的奖励。获得1个【奇亚娜】。已赚取价值:0金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/highrolling2.png",
+      "id": 20841,
+      "isLegend": false,
+      "level": 2,
+      "name": "丶掷骰犭王人灬"
+    },
+    {
+      "desc": "你【心之钢】的【本命】额外获得150%所有已激活的【心之钢】加成。提供1个【瑟提】、1个【凯隐】和1个【伊泽瑞尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bigsolo2.png",
+      "id": 20842,
+      "isLegend": false,
+      "level": 2,
+      "name": "一枝独秀"
+    },
+    {
+      "desc": "当你登场3个或更少的【心之钢】弈子时，将其加成提升140%。获得1个【瑟提】和1个【伊泽瑞尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/smallsquad2.png",
+      "id": 20845,
+      "isLegend": false,
+      "level": 2,
+      "name": "小分队"
+    },
+    {
+      "desc": "获得1个携带着3个【巨人腰带】的【训练假人】。你的【训练假人】每受到700伤害，就会掉落1金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/armorstand2.png",
+      "id": 20849,
+      "isLegend": false,
+      "level": 2,
+      "name": "皮纳塔"
+    },
+    {
+      "desc": "获得1个【基克的先驱】，该装备能提供33%攻击速度给携带者和同一排2格内的友军。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renamezekesherald2.png",
+      "id": 20850,
+      "isLegend": false,
+      "level": 2,
+      "name": "基克的先驱"
+    },
+    {
+      "desc": "获得1个【能量圣杯】，该装备能提供25%法术加成和1法力回复给携带者和同一排2格内的友军。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renamechaliceofpower2.png",
+      "id": 20851,
+      "isLegend": false,
+      "level": 2,
+      "name": "能量圣杯"
+    },
+    {
+      "desc": "获得1个【兰顿之兆】，该装备能提供40护甲和魔法抗性给携带者和1格内的友军。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/randuinsimmovableobject2.png",
+      "id": 20852,
+      "isLegend": false,
+      "level": 2,
+      "name": "兰顿之兆"
+    },
+    {
+      "desc": "开启一个由2星4费弈子组成的商店。你只能购买其中一个。获得16金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/goodfourtune2.png",
+      "id": 20855,
+      "isLegend": false,
+      "level": 2,
+      "name": "四喜临门"
+    },
+    {
+      "desc": "获得3个2费弈子。在5个回合后，再获得3个。每次空投后，下次空投需等待的回合数和提供的弈子数量都会增加1。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/championairdrop2.png",
+      "id": 20856,
+      "isLegend": false,
+      "level": 2,
+      "name": "弈子空投"
+    },
+    {
+      "desc": "获得11个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。  蘑菇有小概率变成巨型蘑菇，提供双倍战利品",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bundleoshrooms2.png",
+      "id": 20857,
+      "isLegend": false,
+      "level": 2,
+      "name": "蘑菇大礼包 II"
+    },
+    {
+      "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。  作弊码：[4#18028#20859#227]",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cheatcode2.png",
+      "id": 20859,
+      "isLegend": false,
+      "level": 2,
+      "name": "作弊码 II"
+    },
+    {
+      "desc": "获得总价值16金币且拥有同一羁绊的弈子。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/reunionshowiii2.png",
+      "id": 20860,
+      "isLegend": false,
+      "level": 2,
+      "name": "重聚演出 II"
+    },
+    {
+      "desc": "获得1个拥有60%伤害减免的【训练假人】。在它存活时，你的弈子受到的所有伤害都会转移给该假人。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/omelas2.png",
+      "id": 20861,
+      "isLegend": false,
+      "level": 2,
+      "name": "假人祭品"
+    },
+    {
+      "desc": "战斗开始12秒后，你的队伍治疗16%最大生命值，并且敌人受到相当于12%最大生命值的真实伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thedrop2.png",
+      "id": 20862,
+      "isLegend": false,
+      "level": 2,
+      "name": "爆点 II"
+    },
+    {
+      "desc": "获得1个【兹若特传送门】，该装备能召唤1个大型虚灵。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/zzrotportal2.png",
+      "id": 20863,
+      "isLegend": false,
+      "level": 2,
+      "name": "兹若特传送门"
+    },
+    {
+      "desc": "获得1个随机纹章和1个【成装锻造器】。与该纹章有同一特质/职业的己方弈子们获得25%攻击速度。  2025【双城之战2】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/westicktogeter3.png",
+      "id": 20866,
+      "isLegend": false,
+      "level": 3,
+      "name": "水乳交融"
+    },
+    {
+      "desc": "开启一个武器库并选择一个生成金币的神器。获得1个【装备拆卸器】和4金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/allthatshimmers2.png",
+      "id": 30002,
+      "isLegend": false,
+      "level": 2,
+      "name": "闪若金鳞+"
+    },
+    {
+      "desc": "获得45金币。在每个回合开始时，在50金币之上，每拥有10金币就会获得1次永久的刷新(最多80金币)。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/invested3.png",
+      "id": 30009,
+      "isLegend": false,
+      "level": 3,
+      "name": "投资++"
+    },
+    {
+      "desc": "获得一个随机2费弈子的2个1星版本。每回合开始时都会获得该弈子的一个1星版本，持续至本局游戏结束。（弈子：？？？）",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/worththewait3.png",
+      "id": 30021,
+      "isLegend": false,
+      "level": 3,
+      "name": "值得等待 II"
+    },
+    {
+      "desc": "购买经验的费用降低1。每当你升级时，获得2生命值和2次免费刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/upwardmobility3.png",
+      "id": 30028,
+      "isLegend": false,
+      "level": 3,
+      "name": "上进心"
+    },
+    {
+      "desc": "你的队伍体型变大，获得225生命值和10%最大生命值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/giantandmighty3.png",
+      "id": 30034,
+      "isLegend": false,
+      "level": 3,
+      "name": "大而有力"
+    },
+    {
+      "desc": "获得1个【投机者之刃】。在6个玩家对战回合后，获得1个【大亨之铠】。这些装备会在提供战斗力的同时给予金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/shimmerscaleessence3.png",
+      "id": 30045,
+      "isLegend": false,
+      "level": 3,
+      "name": "金鳞精粹"
+    },
+    {
+      "desc": "获得4个【巨人腰带】。你的【巨人腰带】提供+85额外生命值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beltoverflow3.png",
+      "id": 30180,
+      "isLegend": false,
+      "level": 3,
+      "name": "腰带溢流"
+    },
+    {
+      "desc": "获得4个【无用大棒】。你的【无用大棒】提供+5%攻击速度。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/wandoverflow3.png",
+      "id": 30181,
+      "isLegend": false,
+      "level": 3,
+      "name": "法杖溢流"
+    },
+    {
+      "desc": "获得4个【暴风大剑】。你的【暴风大剑】提供+4%攻击速度。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bladeoverflow3.png",
+      "id": 30182,
+      "isLegend": false,
+      "level": 3,
+      "name": "大剑溢流"
+    },
+    {
+      "desc": "获得1个【红霸符】、1个【蓝霸符】和1个【英雄复制器】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/onebufftwobuff3.png",
+      "id": 30186,
+      "isLegend": false,
+      "level": 3,
+      "name": "1个霸符，2个霸符"
+    },
+    {
+      "desc": "获得1个随机纹章。在3个回合后，获得1个【金锅铲冠冕】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/tacticianskitchen3.png",
+      "id": 30187,
+      "isLegend": false,
+      "level": 3,
+      "name": "锅铲厨房"
+    },
+    {
+      "desc": "现在以及下2个阶段开始时，投掷3个骰子。根据总点数获得各种奖励。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/addictedtorolling3.png",
+      "id": 30205,
+      "isLegend": false,
+      "level": 3,
+      "name": "意料之中的意外"
+    },
+    {
+      "desc": "获得6金币。你每获得1利息，己方弈子们的最大生命值就永久提高10。你的最大利息增加2。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/investmentstrategy3.png",
+      "id": 30217,
+      "isLegend": false,
+      "level": 3,
+      "name": "投资策略 II"
+    },
+    {
+      "desc": "获得1个随机的棱彩阶强化符文和2金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny3.png",
+      "id": 30491,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩命运"
+    },
+    {
+      "desc": "获得1个随机白银阶强化符文和7金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny1.png",
+      "id": 30494,
+      "isLegend": false,
+      "level": 1,
+      "name": "白银命运++"
+    },
+    {
+      "desc": "战斗开始时，你的前排每有一名己方弈子，后两排的己方弈子就会获得11%法术加成和11%物理加成。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/holdtheline3.png",
+      "id": 30521,
+      "isLegend": false,
+      "level": 3,
+      "name": "坚守防线"
+    },
+    {
+      "desc": "你购买的下个1费弈子变为3星。获得2金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/constructacompanion2.png",
+      "id": 30571,
+      "isLegend": false,
+      "level": 2,
+      "name": "挑个好伙计！"
+    },
+    {
+      "desc": "获得24金币。你的下一个强化符文阶位降低一级。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/advancedloan2.png",
+      "id": 30584,
+      "isLegend": false,
+      "level": 2,
+      "name": "高级贷款"
+    },
+    {
+      "desc": "战斗开始时：你的队伍每秒获得1.5%物理加成和法术加成，持续10秒。在最大层数时，造成10%额外真实伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/awakenedsoul3.png",
+      "id": 30599,
+      "isLegend": false,
+      "level": 3,
+      "name": "灵魂唤醒"
+    },
+    {
+      "desc": "获得2个【正义之手】。装备【正义之手】的友方额外获得15%暴击几率与【技能暴击】。  技能暴击：技能伤害可产生暴击。额外的【技能暴击】提供10%暴击伤害。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/retribution3.png",
+      "id": 30613,
+      "isLegend": false,
+      "level": 3,
+      "name": "正义报复"
+    },
+    {
+      "desc": "获得一件随机坦克装备。在战斗开始8秒后，你的弈子们会在战斗环节的剩余时间里每秒获得4%额外物理加成和法术加成，持续至战斗环节结束。  2025云顶之弈巴黎公开赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thebaronslair3.png",
+      "id": 30617,
+      "isLegend": false,
+      "level": 3,
+      "name": "男爵幻域"
+    },
+    {
+      "desc": "获得1件随机神器。当你降至35生命值时，额外获得1件随机神器、1件随机成装、以及3件随机基础装备。  2023【强音争霸】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/forgedinstrength3.png",
+      "id": 30627,
+      "isLegend": false,
+      "level": 3,
+      "name": "神力天铸"
+    },
+    {
+      "desc": "获得3个随机纹章和2金币",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/thetraittree3.png",
+      "id": 30634,
+      "isLegend": false,
+      "level": 3,
+      "name": "纹章树"
+    },
+    {
+      "desc": "获得1个【金制拆卸器】和4个随机基础装备与4金币。  【金制拆卸器】是一个拥有无限使用次数的【装备拆卸器】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/minmax3.png",
+      "id": 30637,
+      "isLegend": false,
+      "level": 3,
+      "name": "可大可小"
+    },
+    {
+      "desc": "获得1个随机的棱彩阶强化符文和7金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/silverdestinygoldendestinyprismaticdestiny3.png",
+      "id": 30655,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩命运+"
+    },
+    {
+      "desc": "立刻获得16次免费商店刷新，并在剩余游戏时间内每回合获得3次免费商店刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/trade3.png",
+      "id": 30656,
+      "isLegend": false,
+      "level": 3,
+      "name": "贸易中心"
+    },
+    {
+      "desc": "获得1个【神器锻造器】。弈子每携带1个装备，你的队伍就获得16生命值。  已获得的生命值：0  2024【魔法大乱斗】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/sweettreats3.png",
+      "id": 30665,
+      "isLegend": false,
+      "level": 3,
+      "name": "甜点"
+    },
+    {
+      "desc": "获得1个【金铲铲】。携带了【金铲铲】或【金锅锅】系装备的弈子们获得20%攻击速度和3法力回复。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ultrarapidfire2.png",
+      "id": 30668,
+      "isLegend": false,
+      "level": 2,
+      "name": "厨神阿福"
+    },
+    {
+      "desc": "获得2个【秘法手套】。在5场玩家对战回合后，获得另一个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves3.png",
+      "id": 30678,
+      "isLegend": false,
+      "level": 3,
+      "name": "秘法帮派 II+"
+    },
+    {
+      "desc": "获得2个【秘法手套】。在3场玩家对战回合后，获得另一个。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/bandthieves3.png",
+      "id": 30679,
+      "isLegend": false,
+      "level": 3,
+      "name": "秘法帮派 II++"
+    },
+    {
+      "desc": "获得1个包裹，包含1个5费弈子、1个2星1费弈子和5金币。  在接下来的2个阶段开始时，再次获得该包裹。（弈子：？？？）",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/luxurysubscription3.png",
+      "id": 30680,
+      "isLegend": false,
+      "level": 3,
+      "name": "奢侈品订购"
+    },
+    {
+      "desc": "立刻获得13金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/moneyhungry2.png",
+      "id": 30701,
+      "isLegend": false,
+      "level": 2,
+      "name": "贪财+"
+    },
+    {
+      "desc": "获得价值26金币的随机弈子。(保证至少一个5费弈子！)  (每个弈子都有小几率拥有全息效果！)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterpack2.png",
+      "id": 30731,
+      "isLegend": false,
+      "level": 2,
+      "name": "扩展包++"
+    },
+    {
+      "desc": "获得1件随机基础装备和1金币。下7次你赢得玩家对战回合时，获得1件不同的随机基础装备。在此之后，获得1金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/componentquest3.png",
+      "id": 30747,
+      "isLegend": false,
+      "level": 3,
+      "name": "基础装备大冒险"
+    },
+    {
+      "desc": "获得1个随机纹章。在1场玩家对战回合中登场2个非唯一特质/职业后，获得1个奖励。此后提高获得奖励所需的特质/职业数，以及奖励的规模。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/traitladder3.png",
+      "id": 30749,
+      "isLegend": false,
+      "level": 3,
+      "name": "拼盘天梯"
+    },
+    {
+      "desc": "每有1名拥有相同特质/职业的友军，这些弈子们就会获得3.5%物理加成、3.5%法术加成、3.0护甲和3.0魔法抗性。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/verticality3.png",
+      "id": 30750,
+      "isLegend": false,
+      "level": 3,
+      "name": "纵深 III"
+    },
+    {
+      "desc": "获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得6金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/nestinganvils3.png",
+      "id": 30757,
+      "isLegend": false,
+      "level": 3,
+      "name": "锻造器套娃"
+    },
+    {
+      "desc": "当1个弈子在战斗中阵亡后，召唤1个降低1星的复制体，其生命值只有60%。获得3次免费刷新。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/nestingdolls3.png",
+      "id": 30774,
+      "isLegend": false,
+      "level": 3,
+      "name": "弈子套娃"
+    },
+    {
+      "desc": "获得1个【霞】，1个【朔极之矛】和10金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/theimmortaljourney3.png",
+      "id": 30786,
+      "isLegend": false,
+      "level": 3,
+      "name": "我欲成仙"
+    },
+    {
+      "desc": "你的棋盘上每有1个不同的可解锁弈子，你的队伍就会获得40生命值和3%攻击速度。  当前加成:0生命值和0%攻击速度。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rarecollection2.png",
+      "id": 30787,
+      "isLegend": false,
+      "level": 2,
+      "name": "稀有珍藏"
+    },
+    {
+      "desc": "【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockallnite2.png",
+      "id": 30789,
+      "isLegend": false,
+      "level": 2,
+      "name": "彻夜摇滚"
+    },
+    {
+      "desc": "获得1个随机纹章。立刻以及每阶段开始时，获得该特质/职业的1个1星弈子，且该弈子的费用相当于当前阶段数(最多为5)，并获得3金币。（纹章特质/职业：？？？）",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hardcommit3.png",
+      "id": 30792,
+      "isLegend": false,
+      "level": 3,
+      "name": "硬性承诺"
+    },
+    {
+      "desc": "【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ourheartsaligned2.png",
+      "id": 30793,
+      "isLegend": false,
+      "level": 2,
+      "name": "声浪高涨，心跳合拍！"
+    },
+    {
+      "desc": "最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/immortalizedintheater2.png",
+      "id": 30809,
+      "isLegend": false,
+      "level": 2,
+      "name": "在剧院中永生"
+    },
+    {
+      "desc": "每名友军会随机变得更大或更小。  变大的单位获得12%最大生命值、16%物理加成和法术加成。变小的单位获得11%伤害减免和16%攻击速度",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/madscience3.png",
+      "id": 30811,
+      "isLegend": false,
+      "level": 3,
+      "name": "科学狂人"
+    },
+    {
+      "desc": "获得3个【英雄复制器】。但你不能再将弈子升至3星。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duplicatordeal3.png",
+      "id": 30821,
+      "isLegend": false,
+      "level": 3,
+      "name": "盗宗逆徒"
+    },
+    {
+      "desc": "你棋盘上的弈子永久变形为1个比自身高1费的随机弈子(最高5费)。然后重铸你的所有装备，获得1个随机黄金阶强化符文，并获得1件随机成装。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pandorasbox3.png",
+      "id": 30822,
+      "isLegend": false,
+      "level": 3,
+      "name": "超级变形重组器"
+    },
+    {
+      "desc": "获得1个【金铲铲冠冕】和2金币。在剩余游戏时间内，每回合获得2金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/royalties3.png",
+      "id": 30828,
+      "isLegend": false,
+      "level": 3,
+      "name": "版税"
+    },
+    {
+      "desc": "每场玩家对战后，获得1个在你棋盘上随机弈子的复制体。  如果你不同的弈子少于3个，你会转而获得金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cloning3.png",
+      "id": 30829,
+      "isLegend": false,
+      "level": 3,
+      "name": "克隆"
+    },
+    {
+      "desc": "获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。获得1个【蕾欧娜】，1个【艾克】和1个【玛尔扎哈】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/stakeholdermanagement2.png",
+      "id": 30831,
+      "isLegend": false,
+      "level": 2,
+      "name": "股东大会+"
+    },
+    {
+      "desc": "获得1个【经纪人纹章】和一个【蕾欧娜】。每当弈子从【经纪人】处获得加成时，你都有50%几率获得1金币。  从【经纪人】羁绊中收集到35金币后，获得1个【蒙多医生】和1个【狂徒铠甲】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/managementtrack3.png",
+      "id": 30832,
+      "isLegend": false,
+      "level": 3,
+      "name": "生涯规划"
+    },
+    {
+      "desc": "战斗开始时，你独立成对的友军获得8%伤害减免和14%伤害增幅。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/duet3.png",
+      "id": 30835,
+      "isLegend": false,
+      "level": 3,
+      "name": "奇异二重奏 III"
+    },
+    {
+      "desc": "获得1个2星1费非坦克弈子和1个该弈子某一羁绊的纹章。在3-1回合，额外获得6个该弈子的1星复制体。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/staroftheshow3.png",
+      "id": 30843,
+      "isLegend": false,
+      "level": 3,
+      "name": "金色星光秀"
+    },
+    {
+      "desc": "当你登场3个或更少的【心之钢】弈子时，将其加成提升140%。获得1个【瑟提】和1个【伊泽瑞尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/smallsquad2.png",
+      "id": 30845,
+      "isLegend": false,
+      "level": 2,
+      "name": "小分队"
+    },
+    {
+      "desc": "与尚未加入金字塔骗局的玩家战斗后，从他们身上偷取1金币，并给予他们该强化符文的弱化版本。  回合开始时：每有1个加入金字塔骗局的玩家，就会获得1金币；如果所有玩家都已加入金字塔骗局，则获得10金币",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme3.png",
+      "id": 30854,
+      "isLegend": false,
+      "level": 3,
+      "name": "金字塔骗局"
+    },
+    {
+      "desc": "立即且在接下来2个阶段开始时各获得一包英雄。（至少1个弈子拥有全息效果！）",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/boosterbox3.png",
+      "id": 30858,
+      "isLegend": false,
+      "level": 3,
+      "name": "强化宝盒"
+    },
+    {
+      "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。  作弊码：[4#18028#30859#227]",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/cheatcode3.png",
+      "id": 30859,
+      "isLegend": false,
+      "level": 3,
+      "name": "作弊码 III"
+    },
+    {
+      "desc": "你下3次输掉玩家对战时，每次都会获得1个5费弈子和2件基础装备。  2026【星神】全球总决赛",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/huanmiechampionshipaugment3.png",
+      "id": 30864,
+      "isLegend": false,
+      "level": 3,
+      "name": "武者之心，灭而后生"
+    },
+    {
+      "desc": "获得1个【海之歌纹章】、1个【女神之泪】和1个【辛德拉】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beachpopcrown3.png",
+      "id": 31902,
+      "isLegend": false,
+      "level": 3,
+      "name": "海之歌之冕"
+    },
+    {
+      "desc": "获得1个【摇滚恶魔纹章】、1个【正义之手】和1个【卡蜜尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockcrown3.png",
+      "id": 31903,
+      "isLegend": false,
+      "level": 3,
+      "name": "摇滚恶魔之冕"
+    },
+    {
+      "desc": "获得1个【迅击鼓手纹章】、1个【灭世者的死亡之帽】、1个【巴德】和1个【贾克斯】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swiftstrikercrown3.png",
+      "id": 31904,
+      "isLegend": false,
+      "level": 3,
+      "name": "迅击鼓手之冕"
+    },
+    {
+      "desc": "获得1个【法师纹章】、1个【珠光护手】、1个【斯维因】和1个【吉格斯】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/arcanistcrown3.png",
+      "id": 31905,
+      "isLegend": false,
+      "level": 3,
+      "name": "法师之冕"
+    },
+    {
+      "desc": "获得1个【心之钢纹章】、1个【坚定之心】、1个【奎桑提】和1个【凯隐】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelcrown3.png",
+      "id": 31906,
+      "isLegend": false,
+      "level": 3,
+      "name": "心之钢之冕"
+    },
+    {
+      "desc": "获得1个【五杀乐队纹章】、1个【反曲之弓】和1个【纳尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillcrown3.png",
+      "id": 31907,
+      "isLegend": false,
+      "level": 3,
+      "name": "五杀乐队之冕"
+    },
+    {
+      "desc": "获得1个【非主流纹章】、1个【正义之手】和2个【奇亚娜】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renegadecrown3.png",
+      "id": 31908,
+      "isLegend": false,
+      "level": 3,
+      "name": "非主流之冕"
+    },
+    {
+      "desc": "获得1个【真实伤害纹章】、1个【无尽之刃】和1个【赛娜】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/truedamagecrown3.png",
+      "id": 31909,
+      "isLegend": false,
+      "level": 3,
+      "name": "真实伤害之冕"
+    },
+    {
+      "desc": "获得1个【舞者纹章】、1个【泰坦的坚决】和1个【卡蜜尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slayercrown3.png",
+      "id": 31910,
+      "isLegend": false,
+      "level": 3,
+      "name": "舞者之冕"
+    },
+    {
+      "desc": "获得1个【编舞师纹章】、1个【适应性头盔】和1个【辛德拉】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/choreographercrown3.png",
+      "id": 31911,
+      "isLegend": false,
+      "level": 3,
+      "name": "编舞师之冕"
+    },
+    {
+      "desc": "获得1个【古典乐纹章】、1个【石像鬼石板甲】和1个【内瑟斯】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/classicalcrown3.png",
+      "id": 31912,
+      "isLegend": false,
+      "level": 3,
+      "name": "古典乐之冕"
+    },
+    {
+      "desc": "获得1个【音乐制作人纹章】、1个【无尽之刃】、1个【塞娜】和1个【卢锡安】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hitmakercrown3.png",
+      "id": 31914,
+      "isLegend": false,
+      "level": 3,
+      "name": "音乐制作人之冕"
+    },
+    {
+      "desc": "获得1个【大触打击乐纹章】、1个【暴风大剑】和1个【德莱文】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/illbeatscrown3.png",
+      "id": 31915,
+      "isLegend": false,
+      "level": 3,
+      "name": "大触打击乐之冕"
+    },
+    {
+      "desc": "获得1个【爵士乐纹章】、1个【振奋盔甲】、1个【加里奥】和1个【卢锡安】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jazzcrown3.png",
+      "id": 31916,
+      "isLegend": false,
+      "level": 3,
+      "name": "爵士乐之冕"
+    },
+    {
+      "desc": "获得1个【K/DA纹章】、1个【无用大棒】、1个【妮蔻】和1个【古拉加斯】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdacrown3.png",
+      "id": 31917,
+      "isLegend": false,
+      "level": 3,
+      "name": "K/DA之冕"
+    },
+    {
+      "desc": "获得1个【离子火花纹章】、1个【负极斗篷】、1个【伊莉丝】和1个【安妮】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkcrown3.png",
+      "id": 31918,
+      "isLegend": false,
+      "level": 3,
+      "name": "离子火花之冕"
+    },
+    {
+      "desc": "获得【心之钢】棱彩任务、3个【心之钢】弈子、3件基础装备和2金币。  在【(7)心之钢】激活时，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelprismatictour3.png",
+      "id": 31919,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：心之钢+"
+    },
+    {
+      "desc": "获得【离子火花】棱彩任务、3个【离子火花】弈子、2件基础装备和10金币。    在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkprismatictour3.png",
+      "id": 31920,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：离子火花+"
+    },
+    {
+      "desc": "获得【K/DA】棱彩任务、3个【K/DA】弈子、1个【次级英雄复制器】和8次免费刷新。  【K/DA】的弈子总星级达到(21)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdaprismatictour3.png",
+      "id": 31921,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：K/DA+"
+    },
+    {
+      "desc": "获得【真实伤害】棱彩任务、3个【真实伤害】弈子、3件基础装备和2金币。  在激活【(5)真实伤害】的情况下，完成正确的胜负序列！  在激活【(5)真实伤害】的情况下，完成正确的胜负序列！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/truedamageprismatictour3.png",
+      "id": 31922,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：真实伤害+"
+    },
+    {
+      "desc": "获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、2件基础装备和10金币。  在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillprismatictour3.png",
+      "id": 31923,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：五杀乐队+"
+    },
+    {
+      "desc": "获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得8金币。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/nestinganvils3.png",
+      "id": 40757,
+      "isLegend": false,
+      "level": 3,
+      "name": "锻造器套娃+"
+    },
+    {
+      "desc": "最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/immortalizedintheater2.png",
+      "id": 40809,
+      "isLegend": false,
+      "level": 2,
+      "name": "在剧院中永生"
+    },
+    {
+      "desc": "获得1个【海之歌纹章】、1个【拳套】和1个【雷克顿】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/beachpopcrown3.png",
+      "id": 41902,
+      "isLegend": false,
+      "level": 3,
+      "name": "海之歌之环"
+    },
+    {
+      "desc": "获得1个【摇滚恶魔纹章】、1个【无用大棒】和1个【斯维因】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/rockcrown3.png",
+      "id": 41903,
+      "isLegend": false,
+      "level": 3,
+      "name": "摇滚恶魔之环"
+    },
+    {
+      "desc": "获得1个【迅击鼓手纹章】、1个【反曲之弓】、1个【巴德】和1个2星【芸阿娜】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/swiftstrikercrown3.png",
+      "id": 41904,
+      "isLegend": false,
+      "level": 3,
+      "name": "迅击鼓手之环"
+    },
+    {
+      "desc": "获得1个【法师纹章】、1个【女神之泪】、1个【斯维因】和1个【卡尔萨斯】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/arcanistcrown3.png",
+      "id": 41905,
+      "isLegend": false,
+      "level": 3,
+      "name": "法师之环"
+    },
+    {
+      "desc": "获得1个【心之钢纹章】、1个【拳套】、1个【奎桑提】和1个【伊泽瑞尔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelcrown3.png",
+      "id": 41906,
+      "isLegend": false,
+      "level": 3,
+      "name": "心之钢之环"
+    },
+    {
+      "desc": "获得1个【五杀乐队纹章】、1个【负极斗篷】和1个【卡尔萨斯】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillcrown3.png",
+      "id": 41907,
+      "isLegend": false,
+      "level": 3,
+      "name": "五杀乐队之环"
+    },
+    {
+      "desc": "获得1个【非主流纹章】、1个【拳套】和1个2星【奇亚娜】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/renegadecrown3.png",
+      "id": 41908,
+      "isLegend": false,
+      "level": 3,
+      "name": "非主流之环"
+    },
+    {
+      "desc": "获得1个【真实伤害纹章】、1个【巨人腰带】、1个【艾克】和1个【奇亚娜】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/truedamagecrown3.png",
+      "id": 41909,
+      "isLegend": false,
+      "level": 3,
+      "name": "真实伤害之环"
+    },
+    {
+      "desc": "获得1个【舞者纹章】、1个【锁子甲】和1个【贝蕾亚】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/slayercrown3.png",
+      "id": 41910,
+      "isLegend": false,
+      "level": 3,
+      "name": "舞者之环"
+    },
+    {
+      "desc": "获得1个【编舞师纹章】、1个【巨人腰带】和1个【盖伦】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/choreographercrown3.png",
+      "id": 41911,
+      "isLegend": false,
+      "level": 3,
+      "name": "编舞师之环"
+    },
+    {
+      "desc": "获得1个【古典乐纹章】、1个【女神之泪】和1个2星【烈娜塔】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/classicalcrown3.png",
+      "id": 41912,
+      "isLegend": false,
+      "level": 3,
+      "name": "古典乐之环"
+    },
+    {
+      "desc": "获得1个【音乐制作人纹章】、1个【暴风大剑】、1个【塞娜】和1个【卢锡安】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/hitmakercrown3.png",
+      "id": 41914,
+      "isLegend": false,
+      "level": 3,
+      "name": "音乐制作人之环"
+    },
+    {
+      "desc": "获得1个【大触打击乐纹章】、1个【女神之泪】和1个【德莱文】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/illbeatscrown3.png",
+      "id": 41915,
+      "isLegend": false,
+      "level": 3,
+      "name": "大触打击乐之环"
+    },
+    {
+      "desc": "获得1个【爵士乐纹章】、1个【反曲之弓】、1个【巴德】和1个2星【卢锡安】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/jazzcrown3.png",
+      "id": 41916,
+      "isLegend": false,
+      "level": 3,
+      "name": "爵士乐之环"
+    },
+    {
+      "desc": "获得1个【K/DA纹章】、1个【无用大棒】和1个【卡莎】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdacrown3.png",
+      "id": 41917,
+      "isLegend": false,
+      "level": 3,
+      "name": "K/DA之环"
+    },
+    {
+      "desc": "获得1个【离子火花纹章】、1个【无用大棒】和1个【贝蕾亚】。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkcrown3.png",
+      "id": 41918,
+      "isLegend": false,
+      "level": 3,
+      "name": "离子火花之环"
+    },
+    {
+      "desc": "获得【心之钢】棱彩任务、3个【心之钢】弈子、1个【幸运装备宝箱】和7金币。  在【(7)心之钢】激活时，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/heartsteelprismatictour3.png",
+      "id": 41919,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：心之钢"
+    },
+    {
+      "desc": "获得【离子火花】棱彩任务、3个【离子火花】弈子、1个【幸运装备宝箱】和7金币。  在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/ionicsparkprismatictour3.png",
+      "id": 41920,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：离子火花"
+    },
+    {
+      "desc": "获得【K/DA】棱彩任务、3个【K/DA】弈子、2个【微型英雄复制器】、1个【次级英雄复制器】和10金币。  【K/DA】的弈子总星级达到(21)",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/kdaprismatictour3.png",
+      "id": 41921,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：K/DA"
+    },
+    {
+      "desc": "获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、1个【幸运装备宝箱】和7金币。  在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pentakillprismatictour3.png",
+      "id": 41923,
+      "isLegend": false,
+      "level": 3,
+      "name": "棱彩巡演：五杀乐队"
+    },
+    {
+      "desc": "获得1个随机纹章。在每个阶段开始时，获得1个随机纹章。你的队伍每携带一个纹章，就会获得18生命值。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/flexible3.png",
+      "id": 50006,
+      "isLegend": false,
+      "level": 3,
+      "name": "灵活摇摆"
+    },
+    {
+      "desc": "战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png",
+      "id": 308541,
+      "isLegend": false,
+      "level": 1,
+      "name": "金字塔骗局，等级2"
+    },
+    {
+      "desc": "战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png",
+      "id": 308542,
+      "isLegend": false,
+      "level": 1,
+      "name": "金字塔骗局，等级3"
+    },
+    {
+      "desc": "战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png",
+      "id": 308543,
+      "isLegend": false,
+      "level": 1,
+      "name": "金字塔骗局，等级4"
+    },
+    {
+      "desc": "战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png",
+      "id": 308544,
+      "isLegend": false,
+      "level": 1,
+      "name": "金字塔骗局，等级5"
+    },
+    {
+      "desc": "战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png",
+      "id": 308545,
+      "isLegend": false,
+      "level": 1,
+      "name": "金字塔骗局，等级6"
+    },
+    {
+      "desc": "战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png",
+      "id": 308546,
+      "isLegend": false,
+      "level": 1,
+      "name": "金字塔骗局，等级7"
+    },
+    {
+      "desc": "战斗开始时：如果你的对手尚未加入金字塔骗局，则从他们身上偷取1金币，并给予他们该强化符文的弱化版本。",
+      "heroEnhancementType": 0,
+      "icon": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/hex/pyramidscheme1.png",
+      "id": 308547,
+      "isLegend": false,
+      "level": 1,
+      "name": "金字塔骗局，等级8"
+    }
+  ],
+  "count": 364,
+  "season": "S20",
+  "setId": "19",
+  "version": "19.19.3"
+}

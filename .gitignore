@@ -13,3 +13,15 @@ build/
 *.user
 Thumbs.db
 desktop.ini
+
+# game-specific artifacts: retain locally, never commit dumps or keys
+data/dumps/*
+!data/dumps/README.md
+*.key
+__pycache__/
+*.pyc
+
+# local SDK card key material (never commit real keys)
+src/drv/sdk_key.h
+driver_key.txt
+*.map

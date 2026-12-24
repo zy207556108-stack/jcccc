@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "cpp_full_read_200KB_and_scatter_isolation",
+      "rc": 0,
+      "ms": 67.1,
+      "stdout": "[INFO] lease queried=1 init=1 conn=1 mem=1 remain=73468 points=6 deducted=0\n[INFO] identity pid=4336 cr3=0x3B3238000 startMatch=1 gaBase=0x0\n[ OK ] strict read matched all 200000 bytes\n[ OK ] scatter per-item isolation verified (valid ok, unmapped not ok)\n[INFO] ioStats readCalls=1 scatterCalls=2 items=6/7 bytes=200256/200320\nALL PASS\n",
+      "stderr": ""
+    },
+    {
+      "name": "jcc_probe_host_read_valid_va",
+      "rc": 0,
+      "ok": true,
+      "stdout": "[INFO] attached pid=4336\n[ OK ] read va=0x1772E80 size=256 data=08 25 42 5F 7C 99 B6 D3 F0 0E 2B 48 65 82 9F BC D9 F6 14 31 4E 6B 88 A5 C2 DF FC 1A 37 54 71 8E AB C8 E5 03 20 3D 5A 77 94 B1 CE EB 09 26 43 60 7D 9A B7 D4 F1 0F 2C 49 66 83 A0 BD DA F7 15 32\n",
+      "stderr": ""
+    },
+    {
+      "name": "jcc_probe_host_read_unmapped_fails_closed",
+      "rc": 1,
+      "ok": true,
+      "stdout": "[INFO] attached pid=4336\n[FAIL] read va=0x1 size=64 (read: one or more sub-ranges failed to read)\n"
+    },
+    {
+      "name": "cpp_small_block_4KB_exact",
+      "rc": 0,
+      "ok": true,
+      "stdout": "[INFO] lease queried=1 init=1 conn=1 mem=1 remain=73467 points=6 deducted=0\n[INFO] identity pid=4336 cr3=0x3B3238000 startMatch=1 gaBase=0x0\n[ OK ] strict read matched all 4096 bytes\n[ OK ] scatter per-item isolation verified (valid ok, unmapped not ok)\n[INFO] ioStats readCalls=1 scatterCalls=2 items=3/4 bytes=4352/4416\nALL PASS\n"
+    }
+  ]
+}

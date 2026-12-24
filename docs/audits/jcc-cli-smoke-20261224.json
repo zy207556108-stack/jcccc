@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "help",
+      "ok": true
+    },
+    {
+      "name": "self_check",
+      "ok": true
+    },
+    {
+      "name": "once_game_not_running_clean_nonzero",
+      "ok": true
+    },
+    {
+      "name": "once_missing_name_nonzero",
+      "ok": true
+    },
+    {
+      "name": "observe_buy_no_game_no_hang_nonzero",
+      "ok": true
+    },
+    {
+      "name": "replay_wishlist_karthus_buys_slot1",
+      "ok": true
+    }
+  ]
+}

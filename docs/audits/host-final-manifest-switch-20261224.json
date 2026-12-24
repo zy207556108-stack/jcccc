@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "statusRc": 0,
+  "statusOutput": "[drv_host] CMD 26666328064: status\nOK driverInitialized=1 Connected=1 MemReady=1 Version=65536 VirtCapability=0x0 VirtEnabled=0 TargetProcessId=0\nauth.State=1 auth.RemainingSeconds=75205 auth.BalancePoints=6 auth.Deducted=0 auth.ExpiresAtUnix=1798134271 auth.AuthorizedSessions=2\nauxServiceCount=0 auxService=\nattachedPid=0 cr3=0x0 gaBase=0x0 gaSize=0x0\nlastDetail=\n",
+  "manifest": {
+    "requireAdministrator": true,
+    "asInvokerAlsoPresentInResource": false,
+    "PerMonitorV2": true,
+    "realKeyBytesPresent": false
+  },
+  "heartbeatAdvancing": true,
+  "driverServiceState": "Running"
+}

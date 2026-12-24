@@ -1,0 +1,171 @@
+{
+  "gaRva": {
+    "asmVecBegin": "0xB0C8A28",
+    "asmVecEnd": "0xB0C8A30",
+    "classCacheSlot": "0xB0C97E8",
+    "decryptFnRva": "0x2425C70",
+    "decryptSlotRva": "0xad1a5a8",
+    "decryptSlotTermA": "0x2425CB4",
+    "decryptSlotTermB": "0x88F48F4",
+    "encryptFnRva": "0x2425ED0",
+    "globalMetadataSlot": "0xB0C99E8"
+  },
+  "levelWeightsPercent": {
+    "1": [
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    "10": [
+      5,
+      10,
+      20,
+      40,
+      25
+    ],
+    "2": [
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    "3": [
+      75,
+      25,
+      0,
+      0,
+      0
+    ],
+    "4": [
+      55,
+      30,
+      15,
+      0,
+      0
+    ],
+    "5": [
+      45,
+      33,
+      20,
+      2,
+      0
+    ],
+    "6": [
+      30,
+      40,
+      25,
+      5,
+      0
+    ],
+    "7": [
+      19,
+      30,
+      40,
+      10,
+      1
+    ],
+    "8": [
+      15,
+      20,
+      32,
+      30,
+      3
+    ],
+    "9": [
+      10,
+      17,
+      25,
+      33,
+      15
+    ]
+  },
+  "poolInitCountByCost": {
+    "1": 30,
+    "2": 25,
+    "3": 18,
+    "4": 10,
+    "5": 9
+  },
+  "schema": 1,
+  "season": "S20",
+  "setId": "19",
+  "source": {
+    "baselinePath": "data/dumps/baseline/jkchess_hd-2022.3.54f1/live_offsets_verified.json",
+    "baselineSha256": "7142e8851efa24601947f91931f122e23a7d6a1dca6bedb1cab4551cd6084de0",
+    "gameAssemblySha256": "F770C1A11C21FF212F3867F70CB53A0E5D193C1E4A30AC84B4F3DCC4E69AB60A",
+    "metadataSha256": "e4507dd97f3dce11d8b941f62046ac2b3f380b519cb6ea56af6c0c9b75a14158",
+    "verifiedAt": "2026-12-24 (two live matches on process PID 4348, read-only)"
+  },
+  "verifiedLiveFieldOffsets": {
+    "CPlayer": {
+      "CSoGame": 48,
+      "StoreController": 80,
+      "_heroPool": 56,
+      "i8ChairId": 584,
+      "iTAC_Exp": 748,
+      "iTAC_Level": 736,
+      "m_iFakeExp": 920,
+      "m_iFakeLife": 908,
+      "m_iFakeMoney": 924,
+      "m_iPlayerLife": 884,
+      "m_iTAC_Money": 1152,
+      "m_iTAC_Money_enc": 1152,
+      "m_stTACBuyHero": 1104
+    },
+    "CPlayerMgr": {
+      "CSoGame": 24,
+      "m_mirroPlayer": 48,
+      "m_vecPlayer": 32
+    },
+    "CSoGame": {
+      "PlayerMgr": 352,
+      "_battleId": 256,
+      "_mySeatId": 268,
+      "_roomId": 248,
+      "_sceneId": 264,
+      "_vecBattleGroundHero": 136,
+      "_vecBuyHero": 120,
+      "_vecWaitHero": 128,
+      "m_CurrTurnState": 176
+    },
+    "CTAC_HeroKuGroup": {
+      "m_mapHeroQuality": 32,
+      "m_mapQualityHeroKu": 24
+    },
+    "CTAC_HeroKuNode": {
+      "m_iCount": 28,
+      "m_iHeroConfID": 16,
+      "m_iHeroQuality": 20,
+      "m_iInitCount": 32,
+      "m_iWeight": 24
+    },
+    "CTAC_HeroPool": {
+      "_player": 80,
+      "m_heroPool": 48,
+      "m_mapLevelWeigth": 32,
+      "m_stHeroKuGroup": 24
+    },
+    "HeroShopSlotItemProxy": {
+      "_buyHeroData": 128,
+      "_buySkillID": 136,
+      "_isReady": 124,
+      "_lock": 140,
+      "_slotIndex": 120
+    },
+    "TAC_BuyHero": {
+      "_iCostMoney": 24,
+      "_iLeftCount": 32,
+      "_iPos": 28,
+      "_iSrcPos": 36,
+      "stHeroEntity": 16
+    },
+    "TAC_HeroEntity": {
+      "_iEntityID": 16,
+      "_iHeroConfID": 20
+    }
+  },
+  "version": "19.19.3"
+}

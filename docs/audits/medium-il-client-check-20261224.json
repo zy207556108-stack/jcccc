@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "medium_il_file_event_acl",
+      "stdout": "{\"evHandle\": 392, \"evOpenErr\": 0, \"setEventOk\": 1, \"inboxWriteDelete\": true, \"workWriteDelete\": true}",
+      "stderr": ""
+    },
+    {
+      "name": "medium_il_jcc_probe",
+      "childRc": 0,
+      "ok": true,
+      "stdout": "[INFO] attached pid=7996\n[ OK ] read va=0x16A3360 size=64 data=08 25 42 5F 7C 99 B6 D3 F0 0E 2B 48 65 82 9F BC D9 F6 14 31 4E 6B 88 A5 C2 DF FC 1A 37 54 71 8E AB C8 E5 03 20 3D 5A 77 94 B1 CE EB 09 26 43 60 7D 9A B7 D4 F1 0F 2C 49 66 83 A0 BD DA F7 15 32\n[medium_il_launcher] child exitCode=0\n"
+    },
+    {
+      "name": "medium_il_bench_rtt",
+      "childRc": 0,
+      "stdout": "findProcess( absent name ): avg=5.97ms p50=5.31ms\nprocessIdentity          : avg=1.44ms p50=1.40ms\nreadScatter(1 item,64B)  : avg=2.32ms p50=2.28ms\nreadScatter(5 items,64B) : avg=2.40ms p50=2.31ms\nreadScatter(23 items,64B): avg=2.45ms p50=2.39ms\nest 23 sequential 1-item hops: avg=53.3ms; est 23x23-item hops: avg=56.4ms\n[medium_il_launcher] child exitCode=0\n"
+    },
+    {
+      "name": "medium_il_jcc_once_no_game",
+      "childRc": 2,
+      "stdout": "未找到目标进程（jkchess_hd.exe 当前未运行？大厅/对局需游戏已启动）\n[medium_il_launcher] child exitCode=2\n"
+    }
+  ]
+}

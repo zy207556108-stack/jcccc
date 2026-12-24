@@ -1,16 +1,26 @@
 // Kernel-driver backend on top of the DEV_TAO_VM SDK (cvm_sdk.h).
 //
 // Detection-relevant choices kept in this file:
-//   * The API key is decrypted from a compile-time obfuscated literal
-//     (CVM_OBF_A) and passed to CvmSdkInitializeAndWipeKey, which zeroes the
-//     stack buffer before returning. No key is written to disk or registry.
+//   * The API key is read from JCC_DRIVER_KEY (or JCC_DRIVER_KEY_FILE /
+//     driver_key.txt), with an optional compile-time sdk_key.h fallback only
+//     when JCC_WITH_INLINE_SDK_KEY is enabled. The key buffer is passed to
+//     CvmSdkInitializeAndWipeKey and temporary copies are zeroed.
 //   * The config leaves Reserved = 0, so the SDK does not unlink the driver
 //     from PsLoadedModuleList (that triggers PatchGuard 0x109); the default
 //     load-trace scrub still runs.
 //   * Every call goes through the driver's registry channel -- no OpenProcess
 //     handle, no ReadProcessMemory, no window enumeration on the target.
 #include "drv/drv_api.h"
+
+#if defined(JCC_WITH_INLINE_SDK_KEY) && __has_include("drv/sdk_key.h")
 #include "drv/sdk_key.h"
+#define JCC_HAS_INLINE_SDK_KEY 1
+#else
+#define JCC_HAS_INLINE_SDK_KEY 0
+#endif
+#ifndef JCC_DRIVER_KEY_ENV
+#define JCC_DRIVER_KEY_ENV L"JCC_DRIVER_KEY"
+#endif
 
 namespace jcc::drv {
 namespace {
@@ -67,7 +77,7 @@ public:
         char keyBuf[160] = {0};
         std::string key;
         if (!loadKey(key)) {
-            lastError_ = "no driver key: set JCC_DRIVER_KEY or rebuild with sdk_key.h";
+            lastError_ = "no driver key: set JCC_DRIVER_KEY env or provide driver_key.txt (or JCC_DRIVER_KEY_FILE)";
             return false;
         }
         strncpy_s(keyBuf, sizeof(keyBuf), key.c_str(), _TRUNCATE);
@@ -232,24 +242,86 @@ public:
     }
 
 private:
+    static void wipeString(std::string& s) {
+        if (!s.empty()) SecureZeroMemory(s.data(), s.size());
+        s.clear();
+        s.shrink_to_fit();
+    }
+
+    static bool loadKeyFromFile(const std::wstring& path, std::string& key) {
+        HANDLE h = CreateFileW(path.c_str(), GENERIC_READ, FILE_SHARE_READ, nullptr,
+                               OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, nullptr);
+        if (h == INVALID_HANDLE_VALUE) return false;
+        char buf[4096] = {0};
+        DWORD got = 0;
+        const BOOL ok = ReadFile(h, buf, static_cast<DWORD>(sizeof(buf)), &got, nullptr);
+        CloseHandle(h);
+        if (!ok || got == 0) {
+            SecureZeroMemory(buf, sizeof(buf));
+            return false;
+        }
+        std::string content(buf, static_cast<size_t>(got));
+        SecureZeroMemory(buf, sizeof(buf));
+        const size_t first = content.find_first_not_of(" \t\r\n");
+        size_t last = std::string::npos;
+        if (first != std::string::npos) {
+            const size_t end = content.find_first_of(" \t\r\n", first);
+            last = (end == std::string::npos) ? content.size() : end;
+        }
+        if (first != std::string::npos) key = content.substr(first, last - first);
+        wipeString(content);
+        if (key.size() < 1 || key.size() > 128) {
+            wipeString(key);
+            return false;
+        }
+        return true;
+    }
+
     static bool loadKey(std::string& key) {
-        wchar_t envValue[160] = {0};
+        wchar_t envValue[512] = {0};
         const DWORD n = GetEnvironmentVariableW(JCC_DRIVER_KEY_ENV, envValue,
                                                 static_cast<DWORD>(std::size(envValue)));
         if (n > 0 && n < std::size(envValue)) {
             const int needed = WideCharToMultiByte(CP_UTF8, 0, envValue, static_cast<int>(n),
                                                    nullptr, 0, nullptr, nullptr);
             if (needed > 0) {
-                key.resize(static_cast<size_t>(needed));
+                std::string candidate(static_cast<size_t>(needed), '\0');
                 WideCharToMultiByte(CP_UTF8, 0, envValue, static_cast<int>(n),
-                                    key.data(), needed, nullptr, nullptr);
+                                    candidate.data(), needed, nullptr, nullptr);
+                SecureZeroMemory(envValue, sizeof(envValue));
+                SetEnvironmentVariableW(JCC_DRIVER_KEY_ENV, nullptr);
+                if (candidate.size() <= 128) {
+                    key = std::move(candidate);
+                    wipeString(candidate);
+                    return !key.empty();
+                }
+                wipeString(candidate);
+            } else {
+                SecureZeroMemory(envValue, sizeof(envValue));
+                SetEnvironmentVariableW(JCC_DRIVER_KEY_ENV, nullptr);
             }
+        } else {
             SecureZeroMemory(envValue, sizeof(envValue));
-            return !key.empty();
         }
-        SecureZeroMemory(envValue, sizeof(envValue));
+
+        wchar_t fileEnv[1024] = {0};
+        const DWORD fn = GetEnvironmentVariableW(L"JCC_DRIVER_KEY_FILE", fileEnv,
+                                                 static_cast<DWORD>(std::size(fileEnv)));
+        std::wstring keyFile;
+        if (fn > 0 && fn < std::size(fileEnv)) keyFile.assign(fileEnv, fn);
+        SecureZeroMemory(fileEnv, sizeof(fileEnv));
+        if (keyFile.empty()) keyFile = L"driver_key.txt";
+        const bool fileOk = loadKeyFromFile(keyFile, key);
+        SecureZeroMemory(keyFile.data(), keyFile.size() * sizeof(wchar_t));
+        keyFile.clear();
+        if (fileOk) return true;
+
+#if JCC_HAS_INLINE_SDK_KEY
         key = CVM_OBF_A(JCC_SAMPLE_DRIVER_KEY);
-        return !key.empty();
+        if (!key.empty()) return true;
+        wipeString(key);
+#endif
+        return false;
     }
 
     static std::string wideToUtf8(const std::wstring& wide) {

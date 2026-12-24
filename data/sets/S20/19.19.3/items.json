@@ -1,0 +1,1559 @@
+{
+  "count": 172,
+  "items": [
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1001,
+      "kind": "Basic",
+      "name": "暴风之剑",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1002,
+      "kind": "Basic",
+      "name": "反曲之弓",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1003,
+      "kind": "Basic",
+      "name": "无用大棒",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1004,
+      "kind": "Basic",
+      "name": "女神之泪",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1005,
+      "kind": "Basic",
+      "name": "锁子甲",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1006,
+      "kind": "Basic",
+      "name": "负极斗篷",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1007,
+      "kind": "Basic",
+      "name": "巨人腰带",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1008,
+      "kind": "Basic",
+      "name": "金铲铲",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1009,
+      "kind": "Basic",
+      "name": "拳套",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 1010,
+      "kind": "Basic",
+      "name": "金锅锅",
+      "rawType": "基础装备"
+    },
+    {
+      "components": [
+        1001,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2001,
+      "kind": "Completed",
+      "name": "无尽之刃",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1001,
+        1003
+      ],
+      "emblemTraitId": null,
+      "id": 2003,
+      "kind": "Completed",
+      "name": "海克斯科技枪刃",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1001,
+        1004
+      ],
+      "emblemTraitId": null,
+      "id": 2004,
+      "kind": "Completed",
+      "name": "朔极之矛",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1001,
+        1005
+      ],
+      "emblemTraitId": null,
+      "id": 2005,
+      "kind": "Completed",
+      "name": "夜之锋刃",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1001,
+        1006
+      ],
+      "emblemTraitId": null,
+      "id": 2006,
+      "kind": "Completed",
+      "name": "汲取剑",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1001,
+        1007
+      ],
+      "emblemTraitId": null,
+      "id": 2007,
+      "kind": "Completed",
+      "name": "斯特拉克的挑战护手",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1002,
+        1002
+      ],
+      "emblemTraitId": null,
+      "id": 2009,
+      "kind": "Completed",
+      "name": "红霸符",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1002,
+        1003
+      ],
+      "emblemTraitId": null,
+      "id": 2010,
+      "kind": "Completed",
+      "name": "鬼索的狂暴之刃",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1002,
+        1004
+      ],
+      "emblemTraitId": null,
+      "id": 2011,
+      "kind": "Completed",
+      "name": "虚空之杖",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1002,
+        1005
+      ],
+      "emblemTraitId": null,
+      "id": 2012,
+      "kind": "Completed",
+      "name": "泰坦的坚决",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1002,
+        1006
+      ],
+      "emblemTraitId": null,
+      "id": 2013,
+      "kind": "Completed",
+      "name": "海妖之怒",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1002,
+        1007
+      ],
+      "emblemTraitId": null,
+      "id": 2014,
+      "kind": "Completed",
+      "name": "纳什之牙",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1003,
+        1003
+      ],
+      "emblemTraitId": null,
+      "id": 2016,
+      "kind": "Completed",
+      "name": "班克斯的魔法帽",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1003,
+        1004
+      ],
+      "emblemTraitId": null,
+      "id": 2017,
+      "kind": "Completed",
+      "name": "大天使之杖",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1003,
+        1005
+      ],
+      "emblemTraitId": null,
+      "id": 2018,
+      "kind": "Completed",
+      "name": "冕卫",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1003,
+        1006
+      ],
+      "emblemTraitId": null,
+      "id": 2019,
+      "kind": "Completed",
+      "name": "离子火花",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1003,
+        1007
+      ],
+      "emblemTraitId": null,
+      "id": 2020,
+      "kind": "Completed",
+      "name": "莫雷洛秘典",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1004,
+        1004
+      ],
+      "emblemTraitId": null,
+      "id": 2022,
+      "kind": "Completed",
+      "name": "蓝霸符",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1004,
+        1005
+      ],
+      "emblemTraitId": null,
+      "id": 2023,
+      "kind": "Completed",
+      "name": "圣盾使的誓约",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1004,
+        1006
+      ],
+      "emblemTraitId": null,
+      "id": 2024,
+      "kind": "Completed",
+      "name": "适应性头盔",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1004,
+        1007
+      ],
+      "emblemTraitId": null,
+      "id": 2025,
+      "kind": "Completed",
+      "name": "振奋盔甲",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1005,
+        1005
+      ],
+      "emblemTraitId": null,
+      "id": 2027,
+      "kind": "Completed",
+      "name": "棘刺背心",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1005,
+        1006
+      ],
+      "emblemTraitId": null,
+      "id": 2028,
+      "kind": "Completed",
+      "name": "石像鬼石板甲",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1005,
+        1007
+      ],
+      "emblemTraitId": null,
+      "id": 2029,
+      "kind": "Completed",
+      "name": "日炎斗篷",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1006,
+        1006
+      ],
+      "emblemTraitId": null,
+      "id": 2031,
+      "kind": "Completed",
+      "name": "巨龙之爪",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1006,
+        1007
+      ],
+      "emblemTraitId": null,
+      "id": 2032,
+      "kind": "Completed",
+      "name": "薄暮法袍",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1007,
+        1007
+      ],
+      "emblemTraitId": null,
+      "id": 2034,
+      "kind": "Completed",
+      "name": "狂徒铠甲",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1008,
+        1008
+      ],
+      "emblemTraitId": null,
+      "id": 2036,
+      "kind": "Completed",
+      "name": "金铲铲冠冕",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1002,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2037,
+      "kind": "Completed",
+      "name": "最后的轻语",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1003,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2038,
+      "kind": "Completed",
+      "name": "珠光护手",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1004,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2039,
+      "kind": "Completed",
+      "name": "正义之手",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1005,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2040,
+      "kind": "Completed",
+      "name": "坚定之心",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1006,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2041,
+      "kind": "Completed",
+      "name": "水银",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1007,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2042,
+      "kind": "Completed",
+      "name": "强袭者的链枷",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1009,
+        1009
+      ],
+      "emblemTraitId": null,
+      "id": 2044,
+      "kind": "Completed",
+      "name": "秘法手套",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1001,
+        1001
+      ],
+      "emblemTraitId": null,
+      "id": 2045,
+      "kind": "Completed",
+      "name": "锐利之刃",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1001,
+        1002
+      ],
+      "emblemTraitId": null,
+      "id": 2046,
+      "kind": "Completed",
+      "name": "巨人捕手",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1010,
+        1010
+      ],
+      "emblemTraitId": null,
+      "id": 2047,
+      "kind": "Completed",
+      "name": "金锅锅冠冕",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [
+        1010,
+        1008
+      ],
+      "emblemTraitId": null,
+      "id": 2048,
+      "kind": "Completed",
+      "name": "金锅铲冠冕",
+      "rawType": "成型装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2059,
+      "kind": "Radiant",
+      "name": "光明版无尽之刃",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2060,
+      "kind": "Radiant",
+      "name": "光明版海克斯科技枪刃",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2061,
+      "kind": "Radiant",
+      "name": "光明版朔极之矛",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2062,
+      "kind": "Radiant",
+      "name": "光明版夜之锋刃",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2063,
+      "kind": "Radiant",
+      "name": "光明版汲取剑",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2064,
+      "kind": "Radiant",
+      "name": "光明版斯特拉克的挑战护手",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2065,
+      "kind": "Radiant",
+      "name": "光明版红霸符",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2066,
+      "kind": "Radiant",
+      "name": "光明版鬼索的狂暴之刃",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2067,
+      "kind": "Radiant",
+      "name": "光明版虚空之杖",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2068,
+      "kind": "Radiant",
+      "name": "光明版泰坦的坚决",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2069,
+      "kind": "Radiant",
+      "name": "光明版海妖之怒",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2070,
+      "kind": "Radiant",
+      "name": "光明版纳什之牙",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2071,
+      "kind": "Radiant",
+      "name": "光明版班克斯的魔法帽",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2072,
+      "kind": "Radiant",
+      "name": "光明版大天使之杖",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2073,
+      "kind": "Radiant",
+      "name": "光明版冕卫",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2074,
+      "kind": "Radiant",
+      "name": "光明版离子火花",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2075,
+      "kind": "Radiant",
+      "name": "光明版莫雷洛秘典",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2076,
+      "kind": "Radiant",
+      "name": "光明版蓝霸符",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2077,
+      "kind": "Radiant",
+      "name": "光明版圣盾使的誓约",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2078,
+      "kind": "Radiant",
+      "name": "光明版适应性头盔",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2079,
+      "kind": "Radiant",
+      "name": "光明版振奋盔甲",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2080,
+      "kind": "Radiant",
+      "name": "光明版棘刺背心",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2081,
+      "kind": "Radiant",
+      "name": "光明版石像鬼石板甲",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2082,
+      "kind": "Radiant",
+      "name": "光明版日炎斗篷",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2083,
+      "kind": "Radiant",
+      "name": "光明版巨龙之爪",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2084,
+      "kind": "Radiant",
+      "name": "光明版薄暮法袍",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2085,
+      "kind": "Radiant",
+      "name": "光明版狂徒铠甲",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2086,
+      "kind": "Radiant",
+      "name": "光明版最后的轻语",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2087,
+      "kind": "Radiant",
+      "name": "光明版珠光护手",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2088,
+      "kind": "Radiant",
+      "name": "光明版正义之手",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2089,
+      "kind": "Radiant",
+      "name": "光明版坚定之心",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2090,
+      "kind": "Radiant",
+      "name": "光明版水银",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2091,
+      "kind": "Radiant",
+      "name": "光明版强袭者的链枷",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2092,
+      "kind": "Radiant",
+      "name": "光明版秘法手套",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2093,
+      "kind": "Radiant",
+      "name": "光明版锐利之刃",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 2094,
+      "kind": "Radiant",
+      "name": "光明版巨人捕手",
+      "rawType": "光明武器"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3001,
+      "kind": "Unknown",
+      "name": "英雄复制器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3002,
+      "kind": "Unknown",
+      "name": "装备重铸器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3003,
+      "kind": "Unknown",
+      "name": "装备拆卸器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3004,
+      "kind": "Unknown",
+      "name": "灌铅骰子",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3005,
+      "kind": "Unknown",
+      "name": "纹章之书",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3007,
+      "kind": "Unknown",
+      "name": "基础装备锻造器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3008,
+      "kind": "Unknown",
+      "name": "成装锻造器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3009,
+      "kind": "Unknown",
+      "name": "神器装备锻造器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3010,
+      "kind": "Unknown",
+      "name": "次级英雄复制器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3014,
+      "kind": "Unknown",
+      "name": "商店回溯器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3015,
+      "kind": "Unknown",
+      "name": "辅助装锻造器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3016,
+      "kind": "Unknown",
+      "name": "免费刷新道具",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3017,
+      "kind": "Unknown",
+      "name": "五费刷新道具",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3018,
+      "kind": "Unknown",
+      "name": "推荐装备选择器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3019,
+      "kind": "Unknown",
+      "name": "金制拆卸器",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3020,
+      "kind": "Unknown",
+      "name": "杰作升级",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3021,
+      "kind": "Unknown",
+      "name": "战利品",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3028,
+      "kind": "Unknown",
+      "name": "打捞术",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 3029,
+      "kind": "Special",
+      "name": "幸运装备宝箱",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6019,
+      "kind": "Support",
+      "name": "基克的先驱",
+      "rawType": "辅助装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6020,
+      "kind": "Support",
+      "name": "兰顿之兆",
+      "rawType": "辅助装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6021,
+      "kind": "Support",
+      "name": "能量圣杯",
+      "rawType": "辅助装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6022,
+      "kind": "Support",
+      "name": "兹若特传送门",
+      "rawType": "辅助装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6052,
+      "kind": "Artifact",
+      "name": "大亨之铠",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6054,
+      "kind": "Artifact",
+      "name": "死亡之蔑",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6057,
+      "kind": "Artifact",
+      "name": "三相之力",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6058,
+      "kind": "Artifact",
+      "name": "魔蕴",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6059,
+      "kind": "Artifact",
+      "name": "金币收集者",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6060,
+      "kind": "Artifact",
+      "name": "中娅悖论",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6061,
+      "kind": "Artifact",
+      "name": "碎舰者",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6065,
+      "kind": "Artifact",
+      "name": "投机者之刃",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6067,
+      "kind": "Artifact",
+      "name": "飞升护符",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6069,
+      "kind": "Artifact",
+      "name": "鱼骨头",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6070,
+      "kind": "Artifact",
+      "name": "连指手套",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6071,
+      "kind": "Artifact",
+      "name": "卢登的激荡",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6072,
+      "kind": "Artifact",
+      "name": "密银黎明",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6075,
+      "kind": "Artifact",
+      "name": "智慧末刃",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6076,
+      "kind": "Artifact",
+      "name": "禁忌雕像",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6079,
+      "kind": "Artifact",
+      "name": "视界专注",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6080,
+      "kind": "Artifact",
+      "name": "疾射火炮",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6083,
+      "kind": "Artifact",
+      "name": "枯萎珠宝",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6084,
+      "kind": "Artifact",
+      "name": "探索者的护臂",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6085,
+      "kind": "Artifact",
+      "name": "光盾徽章",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6086,
+      "kind": "Artifact",
+      "name": "巫妖之祸",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6087,
+      "kind": "Artifact",
+      "name": "纳沃利烁刃",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6088,
+      "kind": "Artifact",
+      "name": "斯塔缇克电刃",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6089,
+      "kind": "Artifact",
+      "name": "顽强不屈",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6090,
+      "kind": "Artifact",
+      "name": "巨型九头蛇",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6091,
+      "kind": "Special",
+      "name": "黎明核心",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6092,
+      "kind": "Artifact",
+      "name": "黎明圣盾",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6093,
+      "kind": "Artifact",
+      "name": "黄昏圣盾",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6094,
+      "kind": "Artifact",
+      "name": "虚空护手",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6095,
+      "kind": "Artifact",
+      "name": "帽子饮品",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6096,
+      "kind": "Artifact",
+      "name": "恶火小斧",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 6098,
+      "kind": "Artifact",
+      "name": "永恒契约",
+      "rawType": "神器装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9474,
+      "kind": "Special",
+      "name": "天祈绘卷",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9475,
+      "kind": "Special",
+      "name": "异兽绘卷",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9476,
+      "kind": "Special",
+      "name": "本命选择器#1",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9477,
+      "kind": "Special",
+      "name": "本命选择器#2",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9478,
+      "kind": "Special",
+      "name": "蒙多医生的唱片合约",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9479,
+      "kind": "Unknown",
+      "name": "已没收！",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9481,
+      "kind": "Special",
+      "name": "巴德的旅者号角",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9485,
+      "kind": "Special",
+      "name": "离子火花次级英雄复制器",
+      "rawType": "特殊装备"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9486,
+      "kind": "Unknown",
+      "name": "生命值补剂",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9487,
+      "kind": "Unknown",
+      "name": "法术加成补剂",
+      "rawType": "-1"
+    },
+    {
+      "components": [],
+      "emblemTraitId": null,
+      "id": 9488,
+      "kind": "Unknown",
+      "name": "攻击速度补剂",
+      "rawType": "-1"
+    },
+    {
+      "components": [
+        1008,
+        1004
+      ],
+      "emblemTraitId": 508,
+      "id": 41901,
+      "kind": "Emblem",
+      "name": "海之歌纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1008,
+        1002
+      ],
+      "emblemTraitId": 501,
+      "id": 41902,
+      "kind": "Emblem",
+      "name": "古典乐纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1008,
+        1005
+      ],
+      "emblemTraitId": 504,
+      "id": 41903,
+      "kind": "Emblem",
+      "name": "心之钢纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1008,
+        1007
+      ],
+      "emblemTraitId": 500,
+      "id": 41905,
+      "kind": "Emblem",
+      "name": "大触打击乐纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1008,
+        1006
+      ],
+      "emblemTraitId": 513,
+      "id": 41906,
+      "kind": "Emblem",
+      "name": "离子火花纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [],
+      "emblemTraitId": 506,
+      "id": 41907,
+      "kind": "Emblem",
+      "name": "爵士乐纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1008,
+        1003
+      ],
+      "emblemTraitId": 507,
+      "id": 41908,
+      "kind": "Emblem",
+      "name": "K/DA纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1008,
+        1001
+      ],
+      "emblemTraitId": 509,
+      "id": 41909,
+      "kind": "Emblem",
+      "name": "五杀乐队纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1008,
+        1009
+      ],
+      "emblemTraitId": 511,
+      "id": 41910,
+      "kind": "Emblem",
+      "name": "摇滚恶魔纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [],
+      "emblemTraitId": 512,
+      "id": 41911,
+      "kind": "Emblem",
+      "name": "真实伤害纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1003
+      ],
+      "emblemTraitId": 352,
+      "id": 41912,
+      "kind": "Emblem",
+      "name": "法师纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1005
+      ],
+      "emblemTraitId": 353,
+      "id": 41913,
+      "kind": "Emblem",
+      "name": "护卫纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [],
+      "emblemTraitId": 354,
+      "id": 41914,
+      "kind": "Emblem",
+      "name": "编舞师纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1007
+      ],
+      "emblemTraitId": 364,
+      "id": 41916,
+      "kind": "Emblem",
+      "name": "主唱纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1001
+      ],
+      "emblemTraitId": 358,
+      "id": 41917,
+      "kind": "Emblem",
+      "name": "制作人纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [],
+      "emblemTraitId": 357,
+      "id": 41918,
+      "kind": "Emblem",
+      "name": "主宰纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [],
+      "emblemTraitId": 359,
+      "id": 41919,
+      "kind": "Emblem",
+      "name": "经纪人纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1009
+      ],
+      "emblemTraitId": 361,
+      "id": 41920,
+      "kind": "Emblem",
+      "name": "非主流纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1006
+      ],
+      "emblemTraitId": 362,
+      "id": 41921,
+      "kind": "Emblem",
+      "name": "舞者纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1002
+      ],
+      "emblemTraitId": 363,
+      "id": 41922,
+      "kind": "Emblem",
+      "name": "迅击鼓手纹章",
+      "rawType": "转职纹章"
+    },
+    {
+      "components": [
+        1010,
+        1004
+      ],
+      "emblemTraitId": 366,
+      "id": 41923,
+      "kind": "Emblem",
+      "name": "天才纹章",
+      "rawType": "转职纹章"
+    }
+  ],
+  "kindMapping": {
+    "-1": "Unknown",
+    "光明武器": "Radiant",
+    "基础装备": "Basic",
+    "成型装备": "Completed",
+    "特殊装备": "Special",
+    "神器装备": "Artifact",
+    "转职纹章": "Emblem",
+    "辅助装备": "Support"
+  },
+  "season": "S20",
+  "setId": "19",
+  "version": "19.19.3"
+}

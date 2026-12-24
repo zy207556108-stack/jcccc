@@ -2,8 +2,30 @@
 
 #include <windows.h>
 
+#include <string>
+
 namespace jcc::drv {
 namespace {
+
+std::wstring selfBaseNameW() {
+    wchar_t buf[1024] = {0};
+    const DWORD n = GetModuleFileNameW(nullptr, buf, static_cast<DWORD>(sizeof(buf)));
+    if (n == 0 || n >= _countof(buf)) return L"";
+    std::wstring full(buf, n);
+    const size_t pos = full.find_last_of(L"\\/");
+    return pos == std::wstring::npos ? full : full.substr(pos + 1);
+}
+
+std::string wideToUtf8(const std::wstring& w) {
+    if (w.empty()) return {};
+    const int needed = WideCharToMultiByte(CP_UTF8, 0, w.c_str(), static_cast<int>(w.size()),
+                                           nullptr, 0, nullptr, nullptr);
+    if (needed <= 0) return {};
+    std::string out(static_cast<size_t>(needed), '\0');
+    WideCharToMultiByte(CP_UTF8, 0, w.c_str(), static_cast<int>(w.size()),
+                        out.data(), needed, nullptr, nullptr);
+    return out;
+}
 
 class MockDriver final : public Driver {
 public:
@@ -11,13 +33,22 @@ public:
     void close() override { open_ = false; pid_ = 0; }
     bool isOpen() const override { return open_; }
 
-    uint32_t findProcess(const wchar_t*) override { return GetCurrentProcessId(); }
-    bool attach(uint32_t pid) override { pid_ = pid; return true; }
+    uint32_t findProcess(const wchar_t* imageName) override {
+        if (!imageName || !*imageName) return GetCurrentProcessId();
+        const std::wstring selfName = selfBaseNameW();
+        return (!selfName.empty() && _wcsicmp(selfName.c_str(), imageName) == 0) ? GetCurrentProcessId() : 0;
+    }
+    bool attach(uint32_t pid) override {
+        if (pid != GetCurrentProcessId()) return false;
+        pid_ = pid;
+        return true;
+    }
     uint32_t pid() const override { return pid_; }
     std::vector<ProcessEntry> listProcesses() override {
         ProcessEntry self;
         self.pid = GetCurrentProcessId();
-        self.imageName = "jcc_selftest.exe";
+        self.imageName = wideToUtf8(selfBaseNameW());
+        if (self.imageName.empty()) self.imageName = "mock_process.exe";
         return {self};
     }
 

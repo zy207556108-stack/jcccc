@@ -1,0 +1,25 @@
+{
+  "pinfo": {
+    "rc": 0,
+    "ms": 280.5,
+    "line": "OK pinfo pid=9380 cr3=0x1DC246000 peb=0x395000 mainBase=0x7FF645830000 mainSize=0x1A000 gaBase=0x0 gaSize=0x0"
+  },
+  "rscatter": {
+    "rc": 0,
+    "ms": 270.1,
+    "line": "OK rscatter pid=9380 cr3=0x1DC246000 preCr3=0x1DC246000 postCr3=0x1DC246000 n=4 ok=3 bytes=135232",
+    "contentVerified": true,
+    "fixedStrideVerified": true,
+    "pairsFileRemovedByHost": true
+  },
+  "cr3_mismatch": {
+    "rc": 1,
+    "hasMismatchErr": true,
+    "outFilesAbsent": true
+  },
+  "badPidAndHostHealthy": {
+    "pinfoBadRc": 1,
+    "hostStillOk": true
+  },
+  "allOk": true
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "kind": "host_ipc_rtt_benchmark",
+  "note": "Read-only measurements against benign self-spawned child memory via resident jcc_drv_host (no game process involved).",
+  "beforeOptimization": {
+    "hostPidAtMeasure": 31784,
+    "HostClientReadBackend_readScatter_ms": {
+      "avg": 31.14,
+      "p50": 31.16
+    },
+    "HostClientReadBackend_readScatter_23items_ms": {
+      "avg": 31.12,
+      "p50": 31.05
+    },
+    "HostClientReadBackend_processIdentity_ms": {
+      "avg": 61.8,
+      "p50": 61.78
+    },
+    "HostClientReadBackend_findProcess_ms": {
+      "avg": 31.13,
+      "p50": 31.06
+    },
+    "rootCause": "Client Sleep(10) double-read + Sleep(2) poll loop quantized to Windows 15.625ms timer resolution (31.25ms quantum); non-atomic .rsp writes; pinfo re-enumerating all modules + unconditional CvmMemSetProcess; non-GameAssembly targets failing g_gaBase!=0 gate and falling back to per-item IOCTLs."
+  },
+  "afterOptimization": {
+    "hostPidAtMeasure": 19760,
+    "rawHostCommands_ms": {
+      "status": {
+        "avg": 1.13,
+        "p50": 1.12
+      },
+      "pinfo_cached_modules": {
+        "avg": 1.32,
+        "p50": 1.28
+      },
+      "rscatter_file_20x64B_hw_scatter": {
+        "avg": 3.19,
+        "p50": 3.12
+      }
+    },
+    "hostClientReadBackendElevated": {
+      "ok": true,
+      "benchPid": 18840,
+      "canSignalHostWakeEvent": true,
+      "samples": 60,
+      "processIdentity": {
+        "avgMs": 1.341,
+        "p50Ms": 1.316,
+        "p95Ms": 1.47,
+        "minMs": 1.229,
+        "maxMs": 2.339
+      },
+      "readScatter_1x64B": {
+        "avgMs": 2.248,
+        "p50Ms": 2.194,
+        "p95Ms": 3.229,
+        "minMs": 2.103,
+        "maxMs": 3.288
+      },
+      "readScatter_23x64B": {
+        "avgMs": 2.353,
+        "p50Ms": 2.306,
+        "p95Ms": 2.708,
+        "minMs": 2.19,
+        "maxMs": 3.4
+      }
+    },
+    "hostClientReadBackendMediumILNonAdmin": {
+      "ok": true,
+      "benchPid": 14396,
+      "canSignalHostWakeEvent": true,
+      "samples": 60,
+      "processIdentity": {
+        "avgMs": 1.368,
+        "p50Ms": 1.344,
+        "p95Ms": 1.61,
+        "minMs": 1.253,
+        "maxMs": 2.473
+      },
+      "readScatter_1x64B": {
+        "avgMs": 2.267,
+        "p50Ms": 2.201,
+        "p95Ms": 3.243,
+        "minMs": 2.137,
+        "maxMs": 3.331
+      },
+      "readScatter_23x64B": {
+        "avgMs": 2.383,
+        "p50Ms": 2.321,
+        "p95Ms": 3.364,
+        "minMs": 2.209,
+        "maxMs": 3.427
+      }
+    },
+    "fixes": [
+      "Host .rsp/.bin/.ok atomic write (.tmp + MoveFileEx replace) as commit point",
+      "Client removes FlushFileBuffers/WRITE_THROUGH on IPC files, removes Sleep(10), uses GetFileAttributesEx precheck + 15ms SwitchToThread spin + high-resolution waitable timer 1ms fallback (kernel32 only)",
+      "rscatterHex=1 capability negotiated in status handshake; inline rscatter_hex avoids .pairs/.bin/.ok scratch files for small batches; large items fall back to file rscatter",
+      "Host caches module bases per PID+CR3, skips redundant CvmMemSetProcess, runs hardware scatter self-test on main module PE headers for all processes",
+      "Non-snapshot commands skip .progress creation; send CLI sets wake event and cleans its own .rsp/.progress; cleaned 14923 stale work files",
+      "processIdentity throttles full-table NtQuerySystemInformation StartTime re-query to 1s (attach still checks every time; pinfo live CR3 checked every call)"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-24T04:34:08",
+  "purpose": "Real-captured match 2 prep-window replay fixture for offline C++ counter/advise replay (jcc --replay).",
+  "season": "S20",
+  "setId": "19",
+  "clientDataVersion": "19.19.3",
+  "sourceFile": "data/dumps/live/prep-verified-20261224-032342/verified_state.json",
+  "sourceSha256": "8f6f134bb17077a8bd40c8207a4bf5d73444df86954cc585b1636919f63bd5ba",
+  "sourceVerifiedAt": "2026-12-24 03:25:02",
+  "notes": [
+    "snapshotA and snapshotB are the verified double-read A/B captures of match 2; shop semantic content and gold are identical while turnState differs (3 -> 5), matching the known double-read semantics.",
+    "poolNodes contains pool nodes for shop-offered poolKeys (captured in shopPoolNodes); full-pool kind sums are preserved in poolSummaryByQuality.",
+    "capturedAtMs uses a synthetic monotonic replay clock (original wall time is sourceVerifiedAt).",
+    "All names/poolKey/star/costTier come from verified units.json IdCatalog bundle."
+  ],
+  "fixtureFile": "data/replays/S20-19.19.3/prep_window_a_b.json",
+  "fixtureSha256": "e3414044afbbb6f2478e36e0168899346720c1a97932188e639489c26989a182",
+  "snapshotCount": 2,
+  "shopPoolNodesCountPerSnapshot": [
+    5,
+    5
+  ]
+}

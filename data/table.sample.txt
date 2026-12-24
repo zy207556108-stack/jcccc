@@ -1,17 +1,17 @@
-# Sample table. The champion ids and names below are placeholders, not a real
-# season; the pool sizes and odds are typical values and must be checked
-# against the current season. Replace this file with real data before relying
-# on the numbers it produces.
+# Sample table bound to verified S20 ruleset parameters (offline fixture placeholder champion IDs).
+# Source: S20 setId=19 version=19.19.3; verified live CTAC_HeroPool.m_mapLevelWeigth and CTAC_HeroKuNode.m_iInitCount (2026-12-24, baseline live_offsets_verified.json).
+# Champion IDs 101/102/201/301/401/501 below are offline fixture placeholder IDs, NOT real hero confID (非真实英雄 confID).
+# Real DefinitionId -> PoolKey mapping must use IdCatalog bundle (data/sets/<season>/<version>).
 
-# champ <id> <cost> <pool> <name>
-champ 101 1 22 SampleOneA
-champ 102 1 22 SampleOneB
-champ 201 2 20 SampleTwoA
-champ 301 3 17 SampleThreeA
+# champ <id> <cost> <pool> <name>   (pool = verified m_iInitCount per cost band: 30/25/18/10/9)
+champ 101 1 30 SampleOneA
+champ 102 1 30 SampleOneB
+champ 201 2 25 SampleTwoA
+champ 301 3 18 SampleThreeA
 champ 401 4 10 SampleFourA
 champ 501 5 9 SampleFiveA
 
-# odds <level> <t1%> <t2%> <t3%> <t4%> <t5%>
+# odds <level> <t1%> <t2%> <t3%> <t4%> <t5%>   (verified L1-L10 only from m_mapLevelWeigth)
 odds 1 100 0 0 0 0
 odds 2 100 0 0 0 0
 odds 3 75 25 0 0 0
@@ -19,7 +19,6 @@ odds 4 55 30 15 0 0
 odds 5 45 33 20 2 0
 odds 6 30 40 25 5 0
 odds 7 19 30 40 10 1
-odds 8 18 25 32 22 3
-odds 9 10 20 25 35 10
+odds 8 15 20 32 30 3
+odds 9 10 17 25 33 15
 odds 10 5 10 20 40 25
-odds 11 1 2 12 50 35

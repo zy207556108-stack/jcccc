@@ -1,0 +1,8 @@
+// 复制为 sdk_key.h 仅用于本机研究，正式运行请改用环境变量 JCC_DRIVER_KEY 或 build/drv_host/driver_key.txt；严禁提交真实卡密。
+// Copy to sdk_key.h ONLY for local research builds configured with
+// -DJCC_WITH_INLINE_SDK_KEY=ON. Never commit a real key here.
+
+#pragma once
+
+#define JCC_SAMPLE_DRIVER_KEY "REPLACE_WITH_32_CHAR_DRIVER_KEY_PLACEHOLDER"
+#define JCC_DRIVER_KEY_ENV L"JCC_DRIVER_KEY"

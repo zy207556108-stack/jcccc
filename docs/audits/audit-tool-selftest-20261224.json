@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "kind": "audit_binary_selftest_summary",
+  "allPass": true,
+  "totalTests": 29,
+  "passedTests": 29,
+  "failedTests": [],
+  "cases": [
+    {
+      "name": "module_unit_import_matching",
+      "pass": true,
+      "expectedExitCode": null,
+      "actualExitCode": null
+    },
+    {
+      "name": "real_build_jcc_probe_auto_map_and_default_secret",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "real_build_ctest_equivalent_args",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "real_build_default_exe_list",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "isolated_fresh_build_jcc_and_probe_with_explicit_maps",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "neg_map_sdk_lib_and_forbidden_objs",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "neg_overlay_forbidden_strings_ascii_utf16",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "neg_overlay_url_default_strict",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "pos_overlay_url_explicit_allow_url",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "neg_overlay_cvm_mem_write_prefix",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "pos_info_cvm_mem_read_report_only",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "neg_map_present_but_no_project_objs_strict",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "pos_map_no_project_objs_with_no_map_sanity",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "neg_map_optional_still_requires_project_objs_when_map_present",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "neg_map_missing_strict",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "pos_map_missing_with_map_optional",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "neg_empty_map_invalid_even_with_map_optional",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "neg_jcc_map_contains_probe_and_msbuild_obj_names",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "map_pairwise_order_1_to_1_both_pass",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "map_pairwise_swapped_order_second_fails_probe_obj",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "pos_secret_fake_key_absent_in_clean_exe",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "neg_secret_fake_key_ascii_detected_and_redacted",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "neg_secret_fake_key_utf16le_detected_and_redacted",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "pos_no_secret_scan_flag_skips_present_key",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "neg_deviceiocontrol_string_default_fail",
+      "pass": true,
+      "expectedExitCode": 1,
+      "actualExitCode": 1
+    },
+    {
+      "name": "pos_deviceiocontrol_string_explicit_exemption",
+      "pass": true,
+      "expectedExitCode": 0,
+      "actualExitCode": 0
+    },
+    {
+      "name": "err_missing_exe_returns_2_with_json_report",
+      "pass": true,
+      "expectedExitCode": 2,
+      "actualExitCode": 2
+    },
+    {
+      "name": "err_unparseable_pe_returns_2_with_json_report",
+      "pass": true,
+      "expectedExitCode": 2,
+      "actualExitCode": 2
+    },
+    {
+      "name": "err_map_count_mismatch_returns_2",
+      "pass": true,
+      "expectedExitCode": 2,
+      "actualExitCode": 2
+    }
+  ]
+}

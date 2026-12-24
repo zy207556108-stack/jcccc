@@ -1,0 +1,42 @@
+{
+  "bundleFingerprint": "1114d7166800750e531b1f4fa12f71aba5cbd2f15dbe59532a985aa7d0cbb788",
+  "clientBuildGuid": "",
+  "clientDataVersion": "19.19.3",
+  "files": {
+    "layout_baseline.json": "ea8c1d92618a92c8961ee0eb875be757dbcd53b0dbf62412e6a5caa452f028cb",
+    "odds.json": "a7ab1f37a266ccd8b9814217687b15b91e552bf7a6b857570fa89bb0834f795f",
+    "pool.json": "b41438b60cfebf9c161956d3b2c10d9e7f55809bb94d85446a2931f83d9437df",
+    "ruleset.json": "e5cf822fad09f8bc55c33b44dab9b3ebd60dedf4a09e7407195fb7317a369651",
+    "units.json": "6708c067c965f476ffd7d382f6e0ad9fe51ad772e8e95ba0c7e76e0a6c448787"
+  },
+  "mode": "19",
+  "rulesVersion": "s20-19.19.3-verified-20261224",
+  "schema": 1,
+  "season": "S20",
+  "setId": "19",
+  "source": {
+    "baselineJsonPath": "data/dumps/baseline/jkchess_hd-2022.3.54f1/live_offsets_verified.json",
+    "baselineJsonSha256": "7142e8851efa24601947f91931f122e23a7d6a1dca6bedb1cab4551cd6084de0",
+    "chessJsCachePath": "D:\\WeGameApps\\rail_apps\\金铲铲之战 PC版（BETA测试）(2002867)\\jkchess_hd_Data\\Cache\\jcc-store-http_file_images_lol_act_jkzlk_js__19_19-xa099f.json",
+    "chessJsCacheSha256": "3b8b3ad66d21aefbcdde59d78d9625c205f214758f1548d1c40ae8a7e324270b",
+    "chessJsInnerMeta": {
+      "season": "S20",
+      "setId": "19",
+      "time": "2026-12-22 15:49:36",
+      "version": "19.19.3"
+    },
+    "collector": "tools/build_ruleset_bundle.py",
+    "verifiedAt": "2026-12-24 (two live matches on process PID 4348, read-only)"
+  },
+  "verified": {
+    "interestBands": false,
+    "levelWeightsL1_L10": true,
+    "poolInitialCopies": true,
+    "refreshCostStatic": false,
+    "renormalizeEmptyCostBands": false,
+    "shopCostFieldCrossChecked": true,
+    "shopReturnBeforeRefresh": false,
+    "starPoolConsumption1To3": true,
+    "starPoolConsumption4": false
+  }
+}

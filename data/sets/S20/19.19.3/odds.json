@@ -1,0 +1,86 @@
+{
+  "costTiers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "levelWeightsPercent": {
+    "1": [
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    "10": [
+      5,
+      10,
+      20,
+      40,
+      25
+    ],
+    "2": [
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    "3": [
+      75,
+      25,
+      0,
+      0,
+      0
+    ],
+    "4": [
+      55,
+      30,
+      15,
+      0,
+      0
+    ],
+    "5": [
+      45,
+      33,
+      20,
+      2,
+      0
+    ],
+    "6": [
+      30,
+      40,
+      25,
+      5,
+      0
+    ],
+    "7": [
+      19,
+      30,
+      40,
+      10,
+      1
+    ],
+    "8": [
+      15,
+      20,
+      32,
+      30,
+      3
+    ],
+    "9": [
+      10,
+      17,
+      25,
+      33,
+      15
+    ]
+  },
+  "season": "S20",
+  "setId": "19",
+  "source": "live CTAC_HeroPool.m_mapLevelWeigth cross-checked with live_offsets_verified.json and verified_state.json (every row sum=100)",
+  "verified": true,
+  "version": "19.19.3"
+}

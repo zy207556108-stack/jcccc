@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "mainBundleCrosscheckPassed": true,
+  "staticManifestShaAndFingerprintOk": true,
+  "traits": 49,
+  "speciesCount": 35,
+  "classCount": 14,
+  "items": 172,
+  "recipeItems": 55,
+  "emblemItems": 21,
+  "augments": 364,
+  "closureVerified": true,
+  "mainManifestIdentityMatch": true
+}

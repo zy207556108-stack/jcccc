@@ -1,0 +1,1022 @@
+{
+  "entries": [
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11550,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11551,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11552,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11553,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11554,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 30,
+      "poolKey": 11555,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11556,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11557,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11558,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11559,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11560,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11561,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11562,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11563,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 30,
+      "poolKey": 11564,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 30,
+      "poolKey": 11565,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 30,
+      "poolKey": 11566,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 30,
+      "poolKey": 11567,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 30,
+      "poolKey": 11568,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 30,
+      "poolKey": 11570,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 1,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 30,
+      "poolKey": 11571,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12550,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12551,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12552,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12553,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12554,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12555,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12556,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12557,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12558,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12559,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12560,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12561,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12562,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12563,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12564,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 25,
+      "poolKey": 12565,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12566,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12567,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12568,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12569,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12570,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 2,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 25,
+      "poolKey": 12571,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 13550,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13551,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13552,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13553,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13554,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13555,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 18,
+      "poolKey": 13556,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13557,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13558,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13559,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13560,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13561,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13563,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13564,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 18,
+      "poolKey": 13565,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 13566,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 13567,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 18,
+      "poolKey": 13568,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14550,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14551,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14552,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 3,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 18,
+      "poolKey": 14553,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14554,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14555,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14556,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14557,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14558,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14559,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14560,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14561,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14562,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14563,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14564,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14565,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14566,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14567,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14568,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 10,
+      "poolKey": 14569,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14570,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14571,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 4,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 10,
+      "poolKey": 14572,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15550,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15551,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15552,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15553,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15554,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15555,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15556,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15557,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15558,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15559,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15560,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15561,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15563,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15564,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15565,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15566,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": true,
+      "initialCopies": 9,
+      "poolKey": 15567,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15568,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 15569,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17550,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17551,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17552,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17553,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17554,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17555,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17556,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17557,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17558,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17559,
+      "shopEligible": true,
+      "verified": true
+    },
+    {
+      "costTier": 5,
+      "inKnownLivePoolKeySubset": false,
+      "initialCopies": 9,
+      "poolKey": 17560,
+      "shopEligible": true,
+      "verified": true
+    }
+  ],
+  "knownLivePoolKeysSubset": [
+    11550,
+    11551,
+    11552,
+    11553,
+    11554,
+    11556,
+    11557,
+    11558,
+    11559,
+    11560,
+    11561,
+    11562,
+    11563,
+    11564,
+    12550,
+    12552,
+    12553,
+    12554,
+    12555,
+    12556,
+    12557,
+    12558,
+    12560,
+    12561,
+    12562,
+    12563,
+    12564,
+    12565,
+    13551,
+    13552,
+    13553,
+    13554,
+    13555,
+    13557,
+    13558,
+    13559,
+    13560,
+    13561,
+    13563,
+    13564,
+    13566,
+    13567,
+    14550,
+    14552,
+    14553,
+    14554,
+    14555,
+    14556,
+    14559,
+    14560,
+    14561,
+    14562,
+    14566,
+    14568,
+    14569,
+    15553,
+    15556,
+    15558,
+    15559,
+    15561,
+    15564,
+    15565,
+    15567
+  ],
+  "poolCountPrimaryPlane": "CTAC_HeroKuNode.m_iCount",
+  "poolInitCountByCost": {
+    "1": 30,
+    "2": 25,
+    "3": 18,
+    "4": 10,
+    "5": 9
+  },
+  "poolInitCountVerified": true,
+  "poolSummaryByQualityObserved": {
+    "1": {
+      "kinds": 14,
+      "sumCount": 372,
+      "sumInit": 420
+    },
+    "2": {
+      "kinds": 14,
+      "sumCount": 322,
+      "sumInit": 350
+    },
+    "3": {
+      "kinds": 16,
+      "sumCount": 269,
+      "sumInit": 288
+    },
+    "4": {
+      "kinds": 22,
+      "sumCount": 219,
+      "sumInit": 220
+    },
+    "5": {
+      "kinds": 23,
+      "sumCount": 207,
+      "sumInit": 207
+    }
+  },
+  "season": "S20",
+  "setId": "19",
+  "shopLeftCountSemantics": "TAC_BuyHero._iLeftCount mirrors CTAC_HeroKuNode.m_iCount in same window; never sum iLeftCount into pool deductions",
+  "sourceEvidence": "live CTAC_HeroKuNode.m_iInitCount per quality singleton {1:30,2:25,3:18,4:10,5:9} across full walk in prep-verified-20261224-032342 + pool_nodes_live.json + live_offsets_verified.json",
+  "version": "19.19.3"
+}
